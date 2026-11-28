@@ -1657,6 +1657,17 @@ a.poster .cat-label {
   --tint: rgba(163, 230, 53, 0.12);
 }
 
+[data-app='yalltv'] {
+  --bg: #07051a;
+  --bg-2: #0e0a2a;
+  --brand: #8b6cff;
+  --brand-hi: #c4a8ff;
+  --brand-ink: #0c0720;
+  --brand-glow: rgba(139, 108, 255, 0.38);
+  --accent: #c4a8ff;
+  --tint: rgba(139, 108, 255, 0.14);
+}
+
 /* ---------- Desktop screens (Windows apps) ----------
    Same role as .phone, for wide desktop screenshots. */
 

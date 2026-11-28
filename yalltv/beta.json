@@ -2,17 +2,17 @@
   "app": "yalltv",
   "name": "YallTV",
   "channel": "beta",
-  "version": "0.6.0-rc1",
-  "versionCode": 60001,
+  "version": "0.6.0-rc2",
+  "versionCode": 60002,
   "minSupportedVersionCode": 0,
-  "published": "2026-11-28T18:15:44.027Z",
-  "releaseUrl": "https://github.com/yallapps/yalltv/releases/tag/v0.6.0-rc1",
+  "published": "2026-11-28T20:43:41.762Z",
+  "releaseUrl": "https://github.com/yallapps/yalltv/releases/tag/v0.6.0-rc2",
   "assets": {
     "universal": {
-      "name": "yalltv-0.6.0-rc1.apk",
-      "url": "https://github.com/yallapps/yalltv/releases/download/v0.6.0-rc1/yalltv-0.6.0-rc1.apk",
-      "sha256": "44a9fa48d61f500f9b4266cba02fd3373ac4d06b2fa49378485eda6917c9b690"
+      "name": "yalltv-0.6.0-rc2.apk",
+      "url": "https://github.com/yallapps/yalltv/releases/download/v0.6.0-rc2/yalltv-0.6.0-rc2.apk",
+      "sha256": "3ec28f98f08291346a33d7a0f2f3ff52bb548f5defa50e629b4cc22ab2fb0283"
     }
   },
-  "notes": "### Changed\n- **YallTV is free and open source** (GPL-3.0). Every feature works for everyone: no trial, no subscription,\n  no account and no locked screen.\n- **Nothing is sent to YallApps.** No device registration, no ads, no analytics: the app only connects to the\n  user's own sources and guides. Settings › Privacy says so.\n- Home: a \"Support YallTV\" tile; on phones an \"Add a source\" button appears on the welcome card while no\n  source exists.\n\n### Added\n- **Support YallTV** page (Home tile and Settings): explains the donation model; Ko-fi and PayPal links as\n  QR codes on TV (scan with a phone) and buttons on mobile. Links come from the build configuration and are\n  validated (HTTPS, expected host only); none configured = \"coming soon\". Donations unlock nothing.\n- **In-app updates:** once a day (can be turned off in Settings › Updates) YallTV reads a public file on\n  yallapps.github.io; a new version is offered, downloaded, checked against its SHA-256 and installed with\n  the system installer. Your sources, favorites and settings are kept.\n\n### Fixed\n- TV: focus no longer jumps to the Home tab after \"Refresh\" on a source.\n- A refresh requested right after an import finished is no longer ignored."
+  "notes": "### Changed\n- **YallTV is free and open source** (GPL-3.0). Every feature works for everyone: no trial, no subscription,\n  no account and no locked screen.\n- **Nothing is sent to YallApps.** No device registration, no ads, no analytics: the app only connects to the\n  user's own sources and guides. Settings › Privacy says so.\n- Home: a \"Support YallTV\" tile; on phones an \"Add a source\" button appears on the welcome card while no\n  source exists.\n- The guide keeps the last 7 days of programmes (previously 6 hours) so they can be replayed; past days appear\n  for channels with replay. Database v8 (automatic migration): replay settings per channel. Sources must be\n  refreshed once to pick up their replay settings.\n\n### Added\n- **Support YallTV** page (Home tile and Settings): explains the donation model; Ko-fi and PayPal links as\n  QR codes on TV (scan with a phone) and buttons on mobile. Links come from the build configuration and are\n  validated (HTTPS, expected host only); none configured = \"coming soon\". Donations unlock nothing.\n- **In-app updates:** once a day (can be turned off in Settings › Updates) YallTV reads a public file on\n  yallapps.github.io; a new version is offered, downloaded, checked against its SHA-256 and installed with\n  the system installer. Your sources, favorites and settings are kept.\n- **Replay (catch-up)** from the programme guide, for channels whose provider keeps an archive: Xtream panels\n  (`tv_archive`) and M3U playlists (`catchup`, `catchup-days`, `catchup-source`; `default`, `append`, `shift`,\n  `flussonic` and `xc` schemes). Replayable programmes carry a replay icon; on TV, OK on a finished programme\n  replays it, on mobile a tap does. Replays play with the movie player (seek ±10 s, progress bar).\n\n### Fixed\n- TV: focus no longer jumps to the Home tab after \"Refresh\" on a source.\n- A refresh requested right after an import finished is no longer ignored."
 }

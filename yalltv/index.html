@@ -22,18 +22,21 @@
     <link rel="stylesheet" href="/assets/site.css" />
     <script src="/assets/site.js" defer></script>
     <style>
-      /* Hero art: the app icon on a glowing "screen" (no screenshots yet). */
+      /* TV screens (16:9) for the hero and the gallery. */
       .tv-art { display: grid; place-items: center; }
-      .tv-art .screen-frame {
-        width: min(100%, 520px); aspect-ratio: 16 / 9; border-radius: 22px; position: relative; overflow: hidden;
-        background: radial-gradient(120% 90% at 30% 20%, rgba(196, 168, 255, 0.28), transparent 60%),
-          linear-gradient(160deg, #120c33, #07051a 70%);
-        border: 1px solid rgba(196, 168, 255, 0.22);
+      .tv-frame {
+        width: 100%; aspect-ratio: 16 / 9; border-radius: clamp(10px, 1.4vw, 18px); overflow: hidden;
+        background: #0b0f1e; border: 1px solid rgba(196, 168, 255, 0.22);
         box-shadow: 0 40px 120px -30px var(--brand-glow), inset 0 1px 0 rgba(255, 255, 255, 0.06);
-        display: grid; place-items: center;
       }
-      .tv-art .screen-frame img { width: 34%; height: auto; filter: drop-shadow(0 18px 40px rgba(79, 47, 224, 0.55)); }
+      .tv-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .tv-art .tv-frame { width: min(100%, 620px); }
       .tv-art .stand { width: 22%; height: 10px; margin-top: 14px; border-radius: 99px; background: rgba(196, 168, 255, 0.18); }
+      .tv-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+      .tv-gallery figure { margin: 0; }
+      .tv-gallery figcaption { margin-top: 10px; color: var(--muted, #a3a3b5); font-size: 0.95rem; }
+      .tv-gallery figcaption strong { display: block; color: var(--text, #fff); }
+      @media (max-width: 720px) { .tv-gallery { grid-template-columns: 1fr; } }
     </style>
     <script type="application/ld+json">
       {
@@ -105,7 +108,7 @@
           </div>
 
           <div class="tv-art" aria-hidden="true">
-            <div class="screen-frame"><img src="/yalltv/img/icon-512.png" alt="" width="512" height="512" fetchpriority="high" /></div>
+            <div class="tv-frame"><img src="/yalltv/img/tv-home.webp" alt="" width="1280" height="720" fetchpriority="high" /></div>
             <div class="stand"></div>
           </div>
         </div>
@@ -150,6 +153,33 @@
               <h3>Diagnostics that help</h3>
               <p>Import reports, content statistics and an on-demand check of your streams, with clear messages when something does not play.</p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="gallery-title" style="padding-top: 0">
+        <div class="wrap">
+          <div class="row-head reveal">
+            <h2 id="gallery-title">A closer look</h2>
+            <p>On a TV, with a fictional demo catalogue</p>
+          </div>
+          <div class="tv-gallery reveal">
+            <figure>
+              <div class="tv-frame"><img src="/yalltv/img/tv-home.webp" alt="Home screen on a TV: watch live TV, open the guide, browse movies, series and sources" width="1280" height="720" loading="lazy" /></div>
+              <figcaption><strong>Home</strong>Everything one press away</figcaption>
+            </figure>
+            <figure>
+              <div class="tv-frame"><img src="/yalltv/img/tv-guide.webp" alt="Programme guide: a time grid of channels and programmes with category filters" width="1280" height="720" loading="lazy" /></div>
+              <figcaption><strong>Guide</strong>What's on, channel by channel</figcaption>
+            </figure>
+            <figure>
+              <div class="tv-frame"><img src="/yalltv/img/tv-live-player.webp" alt="Live player: channel name, current programme with progress, next programme and remote controls" width="1280" height="720" loading="lazy" /></div>
+              <figcaption><strong>Live player</strong>Now and next, without leaving the picture</figcaption>
+            </figure>
+            <figure>
+              <div class="tv-frame"><img src="/yalltv/img/tv-sources.webp" alt="Sources screen: a demo playlist with its import report and refresh, guide, diagnostics and delete actions" width="1280" height="720" loading="lazy" /></div>
+              <figcaption><strong>Sources</strong>Clear import reports and diagnostics</figcaption>
+            </figure>
           </div>
         </div>
       </section>

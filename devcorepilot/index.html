@@ -242,10 +242,18 @@
 
             <div style="display: grid; gap: 16px">
               <div class="panel">
+                <h3>How to install it</h3>
+                <ol>
+                  <li>Download the installer and open it. It installs for your user, without administrator rights.</li>
+                  <li>The installer is not code-signed yet: if Windows shows "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+                  <li>On first launch, choose whether DevCorePilot may check github.com for updates. Updates are signed and install only when you restart.</li>
+                </ol>
+              </div>
+              <div class="panel">
                 <h3>Verify your download</h3>
                 <p class="small">SHA-256 of the installer:</p>
                 <div class="code" data-sha="win-x64">—</div>
-                <p class="small">Every release also lists its checksums.</p>
+                <p class="small">Every release also lists its checksums in <code>SHA256SUMS.txt</code>.</p>
               </div>
             </div>
           </div>
@@ -289,7 +297,15 @@
             </details>
             <details>
               <summary>Which systems does it run on?</summary>
-              <p>Windows 10 and 11 are verified today. macOS and Linux builds exist and are being validated before release.</p>
+              <p>Windows 10 and 11 (x64). macOS and Linux builds exist and are being validated on real machines before they are offered here.</p>
+            </details>
+            <details>
+              <summary>Why does Windows warn me when I open the installer?</summary>
+              <p>
+                The installer is not code-signed yet, so SmartScreen does not know it. Click <strong>More info</strong>, then
+                <strong>Run anyway</strong>, and check the file with the published checksum. Updates themselves are signed by YallApps and
+                verified by the app before they are installed.
+              </p>
             </details>
             <details>
               <summary>Is it available in my language?</summary>

@@ -1,0 +1,16 @@
+{
+  "app": "devcorepilot",
+  "name": "DevCorePilot",
+  "channel": "stable",
+  "version": "0.2.0",
+  "published": "2026-11-29T17:50:50Z",
+  "releaseUrl": "https://github.com/yallapps/devcorepilot/releases/tag/v0.2.0",
+  "assets": {
+    "win-x64": {
+      "name": "DevCorePilot_0.2.0_x64-setup.exe",
+      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.2.0/DevCorePilot_0.2.0_x64-setup.exe",
+      "sha256": "9fca45678880d606f4661b605c6de881ce2fe8c90ddaeff51d6a01a1d564639a"
+    }
+  },
+  "notes": "First public preview for Windows 10 and 11: Claude Code, Codex, Gemini CLI and OpenCode side by side with plain terminals, sessions that survive closing the window, worktrees and review, a prompt queue delivered through the agents' hooks, English and French, and signed automatic updates (opt-in)."
+}

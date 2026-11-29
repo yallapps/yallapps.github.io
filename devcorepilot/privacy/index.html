@@ -34,7 +34,7 @@
         <div class="wrap">
           <span class="eyebrow">DevCorePilot</span>
           <h1 id="title"><span class="grad">Privacy policy</span></h1>
-          <p class="lead">Last updated: 29 November 2026</p>
+          <p class="lead">Last updated: 29 November 2026 (version 0.2.0)</p>
         </div>
       </section>
 
@@ -43,7 +43,7 @@
           <div class="prose">
             <p>
               <strong>In short:</strong> DevCorePilot does not collect personal data. There is no account, no advertising and no telemetry,
-              and the app sends nothing over the internet by itself. Your code, your sessions and your secrets stay on your computer.
+              and the app sends nothing about you over the internet: its only connection of its own is the optional update check. Your code, your sessions and your secrets stay on your computer.
             </p>
 
             <h2>What the app reads on your computer</h2>
@@ -80,7 +80,13 @@
             <h2>Network</h2>
             <p>
               DevCorePilot opens local connections on your computer only (<code>127.0.0.1</code>), between its window, its session host and
-              your agents' hooks. It makes no internet requests itself. Links you click (documentation, GitHub) open in your browser.
+              your agents' hooks. Links you click (documentation, GitHub) open in your browser.
+            </p>
+            <p>
+              <strong>Updates.</strong> The only internet request DevCorePilot makes itself is the update check, and only if you allow it
+              (it asks once; you can change it in Settings › Updates, and "Check now" is always available). It then downloads a small file
+              from github.com twice a day and, when a new version exists, the new installer. Nothing about you or your projects is sent.
+              GitHub sees the usual technical information of a download, such as your IP address.
             </p>
             <p>
               The app files are hosted on GitHub. Like any web server, GitHub can see the technical information that comes with a download,

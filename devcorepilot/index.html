@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DevCorePilot — Every AI coding agent, one local workspace | YallApps</title>
+    <meta name="description" content="DevCorePilot runs Claude Code, Codex, Gemini CLI and OpenCode side by side with plain terminals, in one local desktop app. Live statuses from documented events only. Free and open source." />
+    <link rel="canonical" href="https://yallapps.github.io/devcorepilot/" />
+    <meta name="theme-color" content="#04090b" />
+    <meta name="color-scheme" content="dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="YallApps" />
+    <meta property="og:title" content="DevCorePilot — Every AI coding agent, one local workspace" />
+    <meta property="og:description" content="Claude Code, Codex, Gemini CLI and OpenCode side by side, with plain terminals. Local first, no account, no telemetry. Free and open source." />
+    <meta property="og:url" content="https://yallapps.github.io/devcorepilot/" />
+    <meta property="og:image" content="https://yallapps.github.io/devcorepilot/img/icon-512.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/devcorepilot/img/icon-256.webp" type="image/webp" />
+    <link rel="apple-touch-icon" href="/devcorepilot/img/apple-touch-icon.png" />
+    <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/site.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "DevCorePilot",
+        "operatingSystem": "Windows 10, Windows 11",
+        "applicationCategory": "DeveloperApplication",
+        "description": "A local-first desktop workspace for AI coding agents: Claude Code, Codex, Gemini CLI and OpenCode side by side with plain terminals, persistent sessions, Git worktrees and live statuses from documented events.",
+        "url": "https://yallapps.github.io/devcorepilot/",
+        "image": "https://yallapps.github.io/devcorepilot/img/icon-512.png",
+        "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "YallApps", "url": "https://yallapps.github.io/" }
+      }
+    </script>
+  </head>
+  <body data-release="/devcorepilot" data-app="devcorepilot">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="YallApps home">
+          <img src="/assets/img/yallapps-mark.svg" width="32" height="32" alt="" />
+          YallApps
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a class="nav-link" href="#features">Features</a>
+          <a class="nav-link" href="#privacy">Privacy</a>
+          <a class="nav-link" href="#faq">FAQ</a>
+          <a class="btn btn-primary" href="#download" data-when="live" hidden>Download</a>
+          <a class="btn btn-primary" href="https://github.com/yallapps/devcorepilot" data-when="soon">Source code</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="billboard app-hero" aria-labelledby="app-title">
+        <div class="wrap">
+          <div class="copy">
+            <div class="title-row">
+              <img src="/devcorepilot/img/icon-256.webp" width="76" height="76" alt="DevCorePilot icon" />
+              <span class="eyebrow">DevCorePilot · Desktop</span>
+            </div>
+            <h1 id="app-title"><span class="grad">Every coding agent.</span><br /><span class="grad">One </span><span class="red">workspace.</span></h1>
+            <p class="lead">
+              Run Claude Code, Codex, Gemini CLI and OpenCode side by side, next to your terminals, in one local desktop app. Their live status
+              comes from the agents' own documented events, never from guessing at terminal text. No account, no telemetry.
+            </p>
+            <div class="ctas">
+              <a class="btn btn-primary" data-when="live" hidden data-asset="win-x64" href="#download">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
+                Download for Windows
+              </a>
+              <a class="btn btn-glass" data-when="live" hidden href="#download">All download options</a>
+              <a class="btn btn-primary" data-when="soon" href="https://github.com/yallapps/devcorepilot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 18-6-6 6-6M16 6l6 6-6 6" /></svg>
+                View the source
+              </a>
+              <a class="btn btn-glass" data-when="soon" href="#features">See what's inside</a>
+            </div>
+            <div class="release-meta">
+              <span data-when="live" hidden><i class="status-dot live" aria-hidden="true"></i><span data-version></span></span>
+              <span data-when="live" hidden data-published></span>
+              <span data-when="soon"><i class="status-dot" aria-hidden="true"></i>In development · first preview coming soon</span>
+              <span>Free and open source (GPL-3.0)</span>
+            </div>
+          </div>
+
+          <div class="screens" aria-hidden="true">
+            <div class="screen"><img src="/devcorepilot/img/workspace.webp" alt="" width="1440" height="978" fetchpriority="high" /></div>
+          </div>
+        </div>
+        <div class="vignette"></div>
+      </section>
+
+      <section id="features" aria-labelledby="features-title">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="eyebrow">Features</span>
+            <h2 id="features-title"><span class="grad">All your agents in view.</span><br /><span class="grad">Nothing done behind your back.</span></h2>
+            <p class="lead">DevCorePilot launches the real agent CLIs you already use and organizes them, without changing how they work.</p>
+          </div>
+          <div class="cards three reveal">
+            <article class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M12 4v16M7 9l2 2-2 2" /></svg></div>
+              <h3>Agents side by side</h3>
+              <p>Claude Code, Codex, Gemini CLI, OpenCode and plain terminals (PowerShell, WSL, Git Bash, bash, zsh) in split views, with groups, colors, search and a command palette.</p>
+            </article>
+            <article class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg></div>
+              <h3>Honest live status</h3>
+              <p>Working, needs your input, ready: reported by each agent's documented hooks and events. When a state is only estimated, the app says so.</p>
+            </article>
+            <article class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5" /></svg></div>
+              <h3>Sessions that survive</h3>
+              <p>Agents keep working when you close the window. Reopen the app and they are re-attached with their output; stopped sessions resume with the agent's official command.</p>
+            </article>
+            <article class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5" /><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="8" r="2.5" /><path d="M6 8.5v7M18 10.5c0 4-6 3-11 5.5" /></svg></div>
+              <h3>Worktrees and review</h3>
+              <p>Give each session its own Git worktree, review every change file by file, then commit and merge only when you confirm.</p>
+            </article>
+            <article class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7M17 15l3 3-3 3" /></svg></div>
+              <h3>A prompt queue that waits</h3>
+              <p>Queue the next prompts, broadcast or schedule them. They are delivered at the end of a turn through the agent's own hooks, never typed blindly into a terminal.</p>
+            </article>
+            <article class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg></div>
+              <h3>Memory, usage and secrets</h3>
+              <p>Opt-in project memory, usage and quota tracking for Claude Code, and a secret vault stored in your system keychain and passed only to the sessions you start.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="gallery-title" style="padding-top: 0">
+        <div class="wrap">
+          <div class="row-head reveal">
+            <h2 id="gallery-title">A closer look</h2>
+            <p>Interface in English and French · swipe to explore</p>
+          </div>
+          <div class="gallery wide reveal" tabindex="0" aria-label="Screenshots of DevCorePilot">
+            <figure>
+              <div class="screen"><img src="/devcorepilot/img/workspace.webp" alt="Workspace with a Claude Code session reported Ready next to a PowerShell terminal" width="1440" height="978" loading="lazy" /></div>
+              <figcaption><strong>Workspace</strong>Agents and terminals, side by side</figcaption>
+            </figure>
+            <figure>
+              <div class="screen"><img src="/devcorepilot/img/dashboard.webp" alt="Dashboard with running sessions, detected agents and projects" width="1440" height="978" loading="lazy" /></div>
+              <figcaption><strong>Dashboard</strong>Every agent at a glance</figcaption>
+            </figure>
+            <figure>
+              <div class="screen"><img src="/devcorepilot/img/new-session.webp" alt="New session dialog: choose an agent or a terminal, a project and a working tree" width="1440" height="978" loading="lazy" /></div>
+              <figcaption><strong>New session</strong>Pick an agent, a folder, a worktree</figcaption>
+            </figure>
+            <figure>
+              <div class="screen"><img src="/devcorepilot/img/sessions.webp" alt="All sessions list with filters by agent, project and status" width="1440" height="978" loading="lazy" /></div>
+              <figcaption><strong>All sessions</strong>Find and resume any conversation</figcaption>
+            </figure>
+            <figure>
+              <div class="screen"><img src="/devcorepilot/img/dashboard-fr.webp" alt="The dashboard with the interface in French" width="1440" height="978" loading="lazy" /></div>
+              <figcaption><strong>En français</strong>Switch language in one click</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacy" aria-labelledby="privacy-title">
+        <div class="wrap split">
+          <div class="section-head reveal" style="margin-bottom: 0">
+            <span class="eyebrow">Privacy</span>
+            <h2 id="privacy-title"><span class="grad">Your code and your keys</span><br /><span class="red">stay on your machine.</span></h2>
+            <p class="lead">DevCorePilot organizes the agents you run. It does not send anything anywhere by itself, and the source is open for anyone to check.</p>
+            <p><a href="/devcorepilot/privacy/">Read the full privacy policy →</a></p>
+          </div>
+          <ul class="checklist reveal">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
+              <div><strong>No account, no telemetry</strong>Install it and use it. Nothing tracks what you do.</div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
+              <div><strong>Never approves for you</strong>Agent permission and trust prompts are always yours to answer.</div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
+              <div><strong>Secrets in your keychain</strong>API keys live in the system keychain, never in clear in files or logs.</div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
+              <div><strong>Open source</strong>Free software under GPL-3.0: read the code, build it yourself, report issues.</div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="download" aria-labelledby="download-title" style="padding-top: 0">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="eyebrow">Download</span>
+            <h2 id="download-title"><span class="grad">Get DevCorePilot.</span></h2>
+            <p class="lead">You need at least one of the agents installed and signed in with its official login: DevCorePilot never asks for your credentials.</p>
+          </div>
+
+          <div class="notice reveal" data-when="soon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+            <div>
+              <strong>DevCorePilot is in development.</strong>
+              <p>The first preview for Windows will appear here. Until then, developers can build it from the source code on GitHub.</p>
+              <p>
+                Want to know when it lands? On GitHub, open the repository and choose <strong>Watch › Custom › Releases</strong>: you get one
+                notification per new version, nothing else.
+              </p>
+              <div class="ctas">
+                <a class="btn btn-primary" href="https://github.com/yallapps/devcorepilot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 18-6-6 6-6M16 6l6 6-6 6" /></svg>
+                  Source code on GitHub
+                </a>
+                <a class="btn btn-glass" href="https://github.com/yallapps/devcorepilot/releases">Releases</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="download-grid" data-when="live" hidden>
+            <div class="files">
+              <div class="file recommended">
+                <div>
+                  <h3>Windows <span class="chip hot">Recommended</span></h3>
+                  <p>Installer for Windows 10 and 11 (x64).</p>
+                </div>
+                <a class="btn btn-primary" data-asset="win-x64" aria-disabled="true" href="#">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
+                  Download
+                </a>
+              </div>
+              <p class="muted-link"><span data-version></span> · <a data-release-link href="https://github.com/yallapps/devcorepilot/releases">Release notes and all files</a></p>
+            </div>
+
+            <div style="display: grid; gap: 16px">
+              <div class="panel">
+                <h3>Verify your download</h3>
+                <p class="small">SHA-256 of the installer:</p>
+                <div class="code" data-sha="win-x64">—</div>
+                <p class="small">Every release also lists its checksums.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" aria-labelledby="faq-title" style="padding-top: 0">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="eyebrow">Questions</span>
+            <h2 id="faq-title"><span class="grad">Good to know.</span></h2>
+          </div>
+          <div class="faq reveal">
+            <details>
+              <summary>Is DevCorePilot free?</summary>
+              <p>
+                Yes. It is free software under the GPL-3.0 license, with no subscription. The agents themselves (Claude Code, Codex, Gemini CLI,
+                OpenCode) keep their own accounts, plans and terms.
+              </p>
+            </details>
+            <details>
+              <summary>Which agents does it support?</summary>
+              <p>
+                Claude Code, OpenAI Codex CLI, Google Gemini CLI and OpenCode (1.x), plus plain terminals. Each agent is launched with its real
+                CLI and its official login; DevCorePilot only checks that credentials exist and never reads them.
+              </p>
+            </details>
+            <details>
+              <summary>Does DevCorePilot send my code anywhere?</summary>
+              <p>
+                No. DevCorePilot itself makes no network requests with your data. The agents you start talk to their providers exactly as they
+                do in a normal terminal, under their own privacy policies.
+              </p>
+            </details>
+            <details>
+              <summary>Will it approve an agent's actions for me?</summary>
+              <p>
+                Never. Permission prompts and folder-trust dialogs are always left to you, and launch options that make an agent approve on its
+                own are refused.
+              </p>
+            </details>
+            <details>
+              <summary>Which systems does it run on?</summary>
+              <p>Windows 10 and 11 are verified today. macOS and Linux builds exist and are being validated before release.</p>
+            </details>
+            <details>
+              <summary>Is it available in my language?</summary>
+              <p>The interface is available in English and French, and follows your system language by default.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>© <span data-year>2026</span> YallApps · Independent app studio</span>
+        <nav aria-label="Footer">
+          <a href="/">All apps</a>
+          <a href="/devcorepilot/privacy/">Privacy policy</a>
+          <a href="https://github.com/yallapps/devcorepilot">Source code</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

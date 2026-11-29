@@ -1657,6 +1657,17 @@ a.poster .cat-label {
   --tint: rgba(163, 230, 53, 0.12);
 }
 
+[data-app='devcorepilot'] {
+  --bg: #04090b;
+  --bg-2: #08141a;
+  --brand: #22c3d6;
+  --brand-hi: #67e8f9;
+  --brand-ink: #031418;
+  --brand-glow: rgba(34, 195, 214, 0.32);
+  --accent: #fbbf24;
+  --tint: rgba(34, 195, 214, 0.12);
+}
+
 [data-app='yalltv'] {
   --bg: #07051a;
   --bg-2: #0e0a2a;

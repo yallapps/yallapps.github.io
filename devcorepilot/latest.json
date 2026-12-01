@@ -2,25 +2,25 @@
   "app": "devcorepilot",
   "name": "DevCorePilot",
   "channel": "stable",
-  "version": "0.3.0",
-  "published": "2026-12-01T21:51:53Z",
-  "releaseUrl": "https://github.com/yallapps/devcorepilot/releases/tag/v0.3.0",
+  "version": "0.4.0",
+  "published": "2026-12-01T23:46:11Z",
+  "releaseUrl": "https://github.com/yallapps/devcorepilot/releases/tag/v0.4.0",
   "assets": {
     "win-x64": {
-      "name": "DevCorePilot_0.3.0_x64-setup.exe",
-      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.3.0/DevCorePilot_0.3.0_x64-setup.exe",
-      "sha256": "718236c207f6ebd37a9ae2902de40caa22a378e92bfe5b0bd44ece1747d382ff"
+      "name": "DevCorePilot_0.4.0_x64-setup.exe",
+      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.4.0/DevCorePilot_0.4.0_x64-setup.exe",
+      "sha256": "b5ef4eead9064bea482e66a43c9c8d5d2d75ac3630acb926c6fa737d03cd85a6"
     },
     "linux-deb": {
-      "name": "DevCorePilot_0.3.0_amd64.deb",
-      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.3.0/DevCorePilot_0.3.0_amd64.deb",
-      "sha256": "78bac00f1943a6911fa04e0c952635923f017cb829d3c83b83ef17f6f82973a7"
+      "name": "DevCorePilot_0.4.0_amd64.deb",
+      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.4.0/DevCorePilot_0.4.0_amd64.deb",
+      "sha256": "a432575d7d20266e5a0c64086ab6c4a3dfb1c093ce2cac1bdbf851b8b5e51485"
     },
     "linux-appimage": {
-      "name": "DevCorePilot_0.3.0_amd64.AppImage",
-      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.3.0/DevCorePilot_0.3.0_amd64.AppImage",
-      "sha256": "33e746a6a0a9f3aca0ccaaab8aa0bed29373072a4127d96b9b4d5fb19ca3d955"
+      "name": "DevCorePilot_0.4.0_amd64.AppImage",
+      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.4.0/DevCorePilot_0.4.0_amd64.AppImage",
+      "sha256": "d6e6475bd568c4956f409c32f0c54f3430ecd50b35096af7fa69d7fbc561f355"
     }
   },
-  "notes": "Linux arrives: .deb (Debian, Ubuntu) and AppImage packages, validated on Ubuntu 24.04, with the same signed opt-in updates as Windows. Also fixes terminal apps started without a visible terminal and tool detection under WSL."
+  "notes": "Conflicts between sessions: DevCorePilot shows which files several agents changed in their worktrees and the conflicts git predicts before you merge. Also a terminal font setting, a black dark theme, a clearer list of running sessions, and a fix for the new session dialog."
 }

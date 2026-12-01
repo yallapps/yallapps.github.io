@@ -26,7 +26,7 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "DevCorePilot",
-        "operatingSystem": "Windows 10, Windows 11",
+        "operatingSystem": "Windows 10, Windows 11, Linux",
         "applicationCategory": "DeveloperApplication",
         "description": "A local-first desktop workspace for AI coding agents: Claude Code, Codex, Gemini CLI and OpenCode side by side with plain terminals, persistent sessions, Git worktrees and live statuses from documented events.",
         "url": "https://yallapps.github.io/devcorepilot/",
@@ -237,6 +237,20 @@
                   Download
                 </a>
               </div>
+              <div class="file">
+                <div>
+                  <h3>Linux · Debian, Ubuntu</h3>
+                  <p>Package for Debian, Ubuntu and derivatives (x64): <code>sudo apt install ./DevCorePilot_*_amd64.deb</code></p>
+                </div>
+                <a class="btn btn-glass" data-asset="linux-deb" aria-disabled="true" href="#">Download .deb</a>
+              </div>
+              <div class="file">
+                <div>
+                  <h3>Linux · AppImage</h3>
+                  <p>Portable build for other distributions (x64): make it executable and run it.</p>
+                </div>
+                <a class="btn btn-glass" data-asset="linux-appimage" aria-disabled="true" href="#">Download AppImage</a>
+              </div>
               <p class="muted-link"><span data-version></span> · <a data-release-link href="https://github.com/yallapps/devcorepilot/releases">Release notes and all files</a></p>
             </div>
 
@@ -244,14 +258,15 @@
               <div class="panel">
                 <h3>How to install it</h3>
                 <ol>
-                  <li>Download the installer and open it. It installs for your user, without administrator rights.</li>
+                  <li><strong>Windows:</strong> download the installer and open it. It installs for your user, without administrator rights.</li>
                   <li>The installer is not code-signed yet: if Windows shows "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+                  <li><strong>Linux:</strong> install the <code>.deb</code> with your package manager, or make the AppImage executable and run it.</li>
                   <li>On first launch, choose whether DevCorePilot may check github.com for updates. Updates are signed and install only when you restart.</li>
                 </ol>
               </div>
               <div class="panel">
                 <h3>Verify your download</h3>
-                <p class="small">SHA-256 of the installer:</p>
+                <p class="small">SHA-256 of the Windows installer:</p>
                 <div class="code" data-sha="win-x64">—</div>
                 <p class="small">Every release also lists its checksums in <code>SHA256SUMS.txt</code>. <a href="https://github.com/yallapps/devcorepilot#code-signing-policy">Code signing policy</a></p>
               </div>
@@ -297,7 +312,7 @@
             </details>
             <details>
               <summary>Which systems does it run on?</summary>
-              <p>Windows 10 and 11 (x64). macOS and Linux builds exist and are being validated on real machines before they are offered here.</p>
+              <p>Windows 10 and 11 (x64), and Linux (x64): Debian, Ubuntu and derivatives with the .deb package, other distributions with the AppImage. macOS is being validated before it is offered here.</p>
             </details>
             <details>
               <summary>Why does Windows warn me when I open the installer?</summary>

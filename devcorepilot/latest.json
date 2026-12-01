@@ -2,15 +2,25 @@
   "app": "devcorepilot",
   "name": "DevCorePilot",
   "channel": "stable",
-  "version": "0.2.0",
-  "published": "2026-11-29T17:50:50Z",
-  "releaseUrl": "https://github.com/yallapps/devcorepilot/releases/tag/v0.2.0",
+  "version": "0.3.0",
+  "published": "2026-12-01T21:51:53Z",
+  "releaseUrl": "https://github.com/yallapps/devcorepilot/releases/tag/v0.3.0",
   "assets": {
     "win-x64": {
-      "name": "DevCorePilot_0.2.0_x64-setup.exe",
-      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.2.0/DevCorePilot_0.2.0_x64-setup.exe",
-      "sha256": "9fca45678880d606f4661b605c6de881ce2fe8c90ddaeff51d6a01a1d564639a"
+      "name": "DevCorePilot_0.3.0_x64-setup.exe",
+      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.3.0/DevCorePilot_0.3.0_x64-setup.exe",
+      "sha256": "718236c207f6ebd37a9ae2902de40caa22a378e92bfe5b0bd44ece1747d382ff"
+    },
+    "linux-deb": {
+      "name": "DevCorePilot_0.3.0_amd64.deb",
+      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.3.0/DevCorePilot_0.3.0_amd64.deb",
+      "sha256": "78bac00f1943a6911fa04e0c952635923f017cb829d3c83b83ef17f6f82973a7"
+    },
+    "linux-appimage": {
+      "name": "DevCorePilot_0.3.0_amd64.AppImage",
+      "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.3.0/DevCorePilot_0.3.0_amd64.AppImage",
+      "sha256": "33e746a6a0a9f3aca0ccaaab8aa0bed29373072a4127d96b9b4d5fb19ca3d955"
     }
   },
-  "notes": "First public preview for Windows 10 and 11: Claude Code, Codex, Gemini CLI and OpenCode side by side with plain terminals, sessions that survive closing the window, worktrees and review, a prompt queue delivered through the agents' hooks, English and French, and signed automatic updates (opt-in)."
+  "notes": "Linux arrives: .deb (Debian, Ubuntu) and AppImage packages, validated on Ubuntu 24.04, with the same signed opt-in updates as Windows. Also fixes terminal apps started without a visible terminal and tool detection under WSL."
 }

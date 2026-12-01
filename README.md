@@ -7,7 +7,7 @@ Static site (HTML, CSS, a little JavaScript), no build step. Fonts are self-host
 - `index.html` — home: the apps, what the studio is building next, principles, how downloads are secured
 - `<app>/` — one page per app (`athkar360`, `nexnum`, `yalltv`, `powerbat360`, `devcorepilot`), its privacy policy and screenshots (`img/`)
 - `<app>/latest.json`, `beta.json`, `android*/`, `yalltv/beta/` — **written by the release workflows; never edit by hand**
-- `about/`, `security/`, `support/`, `legal/`, `privacy/`, `terms/` — studio pages
+- `about/`, `security/` — studio pages (legal notice, website privacy, terms and support pages come once the publisher details are known)
 - `assets/studio.css`, `assets/studio.js` — the design system and the only script; `assets/fonts/`, `assets/img/`
 
 ## Languages

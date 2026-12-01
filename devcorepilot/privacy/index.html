@@ -1,128 +1,153 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy policy — DevCorePilot | YallApps</title>
     <meta name="description" content="How DevCorePilot handles your data: no account, no telemetry, nothing sent by the app itself. Your code, sessions and secrets stay on your computer." />
     <link rel="canonical" href="https://yallapps.github.io/devcorepilot/privacy/" />
-    <meta name="theme-color" content="#04090b" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/devcorepilot/img/icon-256.webp" type="image/webp" />
     <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css" />
-    <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
   </head>
   <body data-app="devcorepilot">
     <a class="skip" href="#main">Skip to content</a>
 
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="/" aria-label="YallApps home">
-          <img src="/assets/img/yallapps-mark.svg" width="32" height="32" alt="" />
-          YallApps
-        </a>
-        <nav class="nav" aria-label="Main">
-          <a class="nav-link" href="/devcorepilot/">DevCorePilot</a>
+        <a class="brand" href="/" aria-label="YallApps home"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="/devcorepilot/#features">Features</a>
+          <a href="/devcorepilot/#privacy">Privacy</a>
+          <a href="/devcorepilot/#download">Download</a>
+          <a href="/devcorepilot/#faq">FAQ</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="page-hero" aria-labelledby="title">
-        <div class="wrap">
-          <span class="eyebrow">DevCorePilot</span>
-          <h1 id="title"><span class="grad">Privacy policy</span></h1>
-          <p class="lead">Last updated: 29 November 2026 (version 0.2.0)</p>
+      <section class="page-head" aria-labelledby="title">
+        <div class="narrow">
+          <div class="app-id">
+            <img src="/devcorepilot/img/icon-256.webp" width="64" height="64" alt="" />
+            <div><b>DevCorePilot</b><span>Windows · Linux</span></div>
+          </div>
+          <h1 class="h2" id="title">Privacy policy</h1>
+          <p class="updated">Last updated: 29 November 2026 (version 0.2.0)</p>
         </div>
       </section>
 
-      <section>
-        <div class="wrap">
-          <div class="prose">
-            <p>
-              <strong>In short:</strong> DevCorePilot does not collect personal data. There is no account, no advertising and no telemetry,
-              and the app sends nothing about you over the internet: its only connection of its own is the optional update check. Your code, your sessions and your secrets stay on your computer.
-            </p>
+      <section class="prose" aria-labelledby="title">
+        <div class="narrow">
+          <p>
+            <strong>In short:</strong> DevCorePilot does not collect personal data. There is no account, no advertising and no telemetry,
+            and the app sends nothing about you over the internet: its only connection of its own is the optional update check. Your code, your sessions and your secrets stay on your computer.
+          </p>
 
-            <h2>What the app reads on your computer</h2>
-            <p>To run and organize your coding agents, DevCorePilot reads, locally:</p>
-            <ul>
-              <li>the project folders you add, and their Git status, branches, worktrees and changes;</li>
-              <li>whether each agent's command-line tool is installed and its version;</li>
-              <li>whether an agent's credentials exist (presence only: their content is never read);</li>
-              <li>the events your agents report through their documented hooks (for example "working", "needs input", "turn complete");</li>
-              <li>the output of the terminals it opens for you.</li>
-            </ul>
+          <h2>What the app reads on your computer</h2>
+          <p>To run and organize your coding agents, DevCorePilot reads, locally:</p>
+          <ul>
+            <li>the project folders you add, and their Git status, branches, worktrees and changes;</li>
+            <li>whether each agent's command-line tool is installed and its version;</li>
+            <li>whether an agent's credentials exist (presence only: their content is never read);</li>
+            <li>the events your agents report through their documented hooks (for example "working", "needs input", "turn complete");</li>
+            <li>the output of the terminals it opens for you.</li>
+          </ul>
 
-            <h2>Data stored on your computer</h2>
-            <p>
-              The app stores its data in your user folder (on Windows <code>%APPDATA%\com.yallapps.devcorepilot</code>): a local database with
-              your projects, sessions, settings, prompts and activity history, and the saved output of your terminals. Secrets you add to the
-              vault are stored in your operating system's keychain (Windows Credential Manager, macOS Keychain or Secret Service on Linux), never
-              in these files.
-            </p>
-            <p>You can delete sessions, memories and secrets from the app, and deleting the folder above removes everything else.</p>
+          <h2>Data stored on your computer</h2>
+          <p>
+            The app stores its data in your user folder (on Windows <code>%APPDATA%\com.yallapps.devcorepilot</code>): a local database with
+            your projects, sessions, settings, prompts and activity history, and the saved output of your terminals. Secrets you add to the
+            vault are stored in your operating system's keychain (Windows Credential Manager, macOS Keychain or Secret Service on Linux), never
+            in these files.
+          </p>
+          <p>You can delete sessions, memories and secrets from the app, and deleting the folder above removes everything else.</p>
 
-            <h2>Your agents</h2>
-            <p>
-              DevCorePilot starts the agents you choose (Claude Code, Codex, Gemini CLI, OpenCode) with their own official login. Those agents
-              send your prompts and code to their providers exactly as they do in a normal terminal, under the providers' own privacy policies.
-              DevCorePilot does not change where they send data and does not receive any copy.
-            </p>
-            <p>
-              The optional AI memory is off until you accept its terms in Settings. When it is on, a summary of a session is produced by your own
-              agent's command-line tool, so that request goes to the same provider as the session; the summary is then stored locally and can be
-              edited or deleted.
-            </p>
+          <h2>Your agents</h2>
+          <p>
+            DevCorePilot starts the agents you choose (Claude Code, Codex, Gemini CLI, OpenCode) with their own official login. Those agents
+            send your prompts and code to their providers exactly as they do in a normal terminal, under the providers' own privacy policies.
+            DevCorePilot does not change where they send data and does not receive any copy.
+          </p>
+          <p>
+            The optional AI memory is off until you accept its terms in Settings. When it is on, a summary of a session is produced by your own
+            agent's command-line tool, so that request goes to the same provider as the session; the summary is then stored locally and can be
+            edited or deleted.
+          </p>
 
-            <h2>Network</h2>
-            <p>
-              DevCorePilot opens local connections on your computer only (<code>127.0.0.1</code>), between its window, its session host and
-              your agents' hooks. Links you click (documentation, GitHub) open in your browser.
-            </p>
-            <p>
-              <strong>Updates.</strong> The only internet request DevCorePilot makes itself is the update check, and only if you allow it
-              (it asks once; you can change it in Settings › Updates, and "Check now" is always available). It then downloads a small file
-              from github.com twice a day and, when a new version exists, the new installer. Nothing about you or your projects is sent.
-              GitHub sees the usual technical information of a download, such as your IP address.
-            </p>
-            <p>
-              The app files are hosted on GitHub. Like any web server, GitHub can see the technical information that comes with a download,
-              such as your IP address, under its own privacy statement. YallApps does not receive or store this information.
-            </p>
+          <h2>Network</h2>
+          <p>
+            DevCorePilot opens local connections on your computer only (<code>127.0.0.1</code>), between its window, its session host and
+            your agents' hooks. Links you click (documentation, GitHub) open in your browser.
+          </p>
+          <p>
+            <strong>Updates.</strong> The only internet request DevCorePilot makes itself is the update check, and only if you allow it
+            (it asks once; you can change it in Settings › Updates, and "Check now" is always available). It then downloads a small file
+            from github.com twice a day and, when a new version exists, the new installer. Nothing about you or your projects is sent.
+            GitHub sees the usual technical information of a download, such as your IP address.
+          </p>
+          <p>
+            The app files are hosted on GitHub. Like any web server, GitHub can see the technical information that comes with a download,
+            such as your IP address, under its own privacy statement. YallApps does not receive or store this information.
+          </p>
 
-            <h2>This website</h2>
-            <p>
-              This website uses no cookies, no analytics and no third-party fonts or scripts, and stores nothing in your browser. It is
-              hosted on GitHub Pages.
-            </p>
+          <h2>This website</h2>
+          <p>
+            This website uses no cookies, no analytics and no third-party fonts or scripts, and stores nothing in your browser. It is
+            hosted on GitHub Pages.
+          </p>
 
-            <h2>Children</h2>
-            <p>The app collects no personal data from anyone, including children.</p>
+          <h2>Children</h2>
+          <p>The app collects no personal data from anyone, including children.</p>
 
-            <h2>Changes</h2>
-            <p>If this policy changes, the new version will be published on this page with a new date.</p>
+          <h2>Changes</h2>
+          <p>If this policy changes, the new version will be published on this page with a new date.</p>
 
-            <h2>Contact</h2>
-            <p>
-              Questions about this policy can be asked by opening an issue on
-              <a href="https://github.com/yallapps/devcorepilot/issues">github.com/yallapps/devcorepilot</a>. Security issues can be reported
-              privately from the repository's Security tab.
-            </p>
-          </div>
+          <h2>Contact</h2>
+          <p>
+            Questions about this policy can be asked by opening an issue on
+            <a href="https://github.com/yallapps/devcorepilot/issues">github.com/yallapps/devcorepilot</a>. Security issues can be reported
+            privately from the repository's Security tab.
+          </p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span data-year>2026</span> YallApps</span>
-        <nav aria-label="Footer">
-          <a href="/">All apps</a>
-          <a href="/devcorepilot/">DevCorePilot</a>
-        </nav>
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>Independent app studio. Apps for Android, Windows and Linux, without ads or tracking.</p>
+          </div>
+          <div>
+            <h2>DevCorePilot</h2>
+            <ul>
+              <li><a href="/devcorepilot/#download">Download</a></li>
+              <li><a href="/devcorepilot/privacy/">Privacy policy</a></li>
+              <li><a href="https://github.com/yallapps/devcorepilot/releases">Release history</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Studio</h2>
+            <ul>
+              <li><a href="/">All apps</a></li>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/security/">Security</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>No cookies. No analytics.</span>
+        </div>
       </div>
     </footer>
   </body>

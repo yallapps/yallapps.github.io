@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sécurité | YallApps</title>
+    <meta name="description" content="Comment les téléchargements YallApps sont compilés, signés et vérifiés, et comment contrôler un fichier avant de l’installer." />
+    <link rel="canonical" href="https://yallapps.github.io/fr/security/" />
+    <link rel="alternate" hreflang="en" href="https://yallapps.github.io/security/" />
+    <link rel="alternate" hreflang="fr" href="https://yallapps.github.io/fr/security/" />
+    <link rel="alternate" hreflang="x-default" href="https://yallapps.github.io/security/" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="YallApps" />
+    <meta property="og:title" content="Sécurité | YallApps" />
+    <meta property="og:description" content="Comment les téléchargements YallApps sont compilés, signés et vérifiés, et comment contrôler un fichier avant de l’installer." />
+    <meta property="og:url" content="https://yallapps.github.io/fr/security/" />
+    <meta property="og:image" content="https://yallapps.github.io/assets/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Aller au contenu</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/fr/" aria-label="Accueil YallApps"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Principal">
+          <a href="/fr/#apps">Apps</a>
+          <a href="/fr/about/">Studio</a>
+          <a href="/fr/security/">Sécurité</a>
+          <span class="lang">
+            <a href="/security/" lang="en" hreflang="en">EN</a>
+            <a href="/fr/security/" lang="fr" hreflang="fr" aria-current="true">FR</a>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-head" aria-labelledby="title">
+        <div class="wrap">
+          <div class="narrow">
+            <span class="kicker"><i class="dot" aria-hidden="true"></i>Sécurité</span>
+            <h1 class="display" id="title">Des téléchargements vérifiables.</h1>
+            <p class="lead">Nos apps sont distribuées directement, hors des boutiques. Voici comment s’assurer qu’un fichier est bien celui que nous avons publié.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="prose" aria-label="Sécurité">
+        <div class="wrap">
+          <div class="narrow">
+            <h2>D’où viennent les fichiers</h2>
+            <p>Chaque version est compilée par GitHub Actions à partir d’un commit étiqueté du code source, puis publiée comme release GitHub. Les téléchargements sont servis depuis <strong>github.com</strong>. Chaque release contient un fichier <code>SHA256SUMS.txt</code>.</p>
+
+            <h2>Signature</h2>
+            <p>Les apps Android sont signées avec une clé de publication qui ne change jamais. Android refuse d’installer une mise à jour signée avec une autre clé : une mise à jour ne peut donc venir que du même éditeur que l’app déjà installée. Chaque page d’app publie l’empreinte SHA-256 du certificat de signature.</p>
+
+            <h2>Vérifier un fichier avant de l’installer</h2>
+            <h3>Somme de contrôle (toutes plateformes)</h3>
+            <p>Calculez le SHA-256 du fichier téléchargé et comparez-le à la valeur indiquée sur la page de l’app ou dans <code>SHA256SUMS.txt</code>.</p>
+            <pre><code># Windows (PowerShell)
+Get-FileHash .\fichier -Algorithm SHA256
+
+# macOS
+shasum -a 256 fichier
+
+# Linux
+sha256sum fichier</code></pre>
+            <h3>Certificat de signature Android</h3>
+            <p>Avec <code>apksigner</code>, fourni dans les build-tools du SDK Android :</p>
+            <pre><code>apksigner verify --print-certs fichier.apk</code></pre>
+            <p>Comparez la ligne « certificate SHA-256 digest » avec l’empreinte de la page de l’app. Si elle diffère, n’installez pas le fichier.</p>
+
+            <h2>Comment les mises à jour intégrées restent sûres</h2>
+            <ul>
+              <li>Les apps Android lisent une fois par jour un manifeste public sur <strong>yallapps.github.io</strong>. Vous pouvez le désactiver dans l’app.</li>
+              <li>Elles n’acceptent que des fichiers hébergés sur <strong>github.com/yallapps</strong>.</li>
+              <li>Elles vérifient le SHA-256 du fichier avant d’ouvrir l’installateur.</li>
+              <li>Les mises à jour de DevCorePilot sont vérifiées par la signature de l’updater Tauri (minisign).</li>
+            </ul>
+
+            <h2>Signaler une vulnérabilité</h2>
+            <p>Signalez les problèmes de sécurité en privé, jamais dans un ticket public. Pour DevCorePilot, utilisez le signalement privé de GitHub : <a href="https://github.com/yallapps/devcorepilot/security/advisories/new">signaler une vulnérabilité</a>. Une adresse de contact sécurité pour les autres apps sera publiée prochainement sur cette page. Indiquez l’app, sa version et les étapes pour reproduire.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/fr/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>Studio d’apps indépendant. Des apps pour Android, Windows et Linux, sans publicité ni pistage.</p>
+          </div>
+          <div>
+            <h2>Apps</h2>
+            <ul>
+              <li><a href="/fr/athkar360/">Athkar 360</a></li>
+              <li><a href="/nexnum/">NexNum</a></li>
+              <li><a href="/yalltv/">YallTV</a></li>
+              <li><a href="/powerbat360/">PowerBat360</a></li>
+              <li><a href="/devcorepilot/">DevCorePilot</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Studio</h2>
+            <ul>
+              <li><a href="/fr/about/">À propos</a></li>
+              <li><a href="/fr/security/">Sécurité</a></li>
+              <li><a href="https://github.com/yallapps">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>Pas de cookies. Pas d’analyse.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

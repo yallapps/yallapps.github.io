@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl" class="no-js">
+<html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -10,8 +10,8 @@
     <link rel="alternate" hreflang="fr" href="https://yallapps.github.io/fr/athkar360/" />
     <link rel="alternate" hreflang="ar" href="https://yallapps.github.io/ar/athkar360/" />
     <link rel="alternate" hreflang="x-default" href="https://yallapps.github.io/athkar360/" />
-    <meta name="theme-color" content="#040806" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
     <meta property="og:locale" content="ar_AR" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="YallApps" />
@@ -27,8 +27,8 @@
     <link rel="apple-touch-icon" href="/athkar360/img/apple-touch-icon.png" />
     <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css" />
-    <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -50,17 +50,16 @@
 
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="/ar/" aria-label="الصفحة الرئيسية لـ YallApps">
-          <img src="/assets/img/yallapps-mark.svg" width="32" height="32" alt="" />
-          YallApps
-        </a>
-        <nav class="nav" aria-label="القائمة الرئيسية">
-          <a class="nav-link" href="#features">المزايا</a>
-          <a class="nav-link" href="#privacy">الخصوصية</a>
-          <a class="nav-link" href="#faq">أسئلة شائعة</a>
-          <a class="btn btn-primary" href="#download" data-when="live" hidden>تنزيل</a>
-          <a class="btn btn-primary" href="#download" data-when="soon">أعلمني</a>
-          <span class="lang-switch">
+        <a class="brand" href="/ar/" aria-label="الصفحة الرئيسية لـ YallApps"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="القائمة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+          <a href="#features">المزايا</a>
+          <a href="#privacy">الخصوصية</a>
+          <a href="#download">التنزيل</a>
+          <a href="#faq">أسئلة شائعة</a>
+          <span class="lang">
             <a href="/athkar360/" lang="en" hreflang="en">EN</a>
             <a href="/fr/athkar360/" lang="fr" hreflang="fr">FR</a>
             <a href="/ar/athkar360/" lang="ar" hreflang="ar" aria-current="true">عربي</a>
@@ -70,81 +69,87 @@
     </header>
 
     <main id="main">
-      <section class="billboard app-hero" aria-labelledby="app-title">
+      <section class="app-hero" aria-labelledby="app-title">
         <div class="wrap">
           <div class="copy">
-            <div class="title-row">
-              <img src="/athkar360/img/icon-256.webp" width="76" height="76" alt="أيقونة Athkar 360" />
-              <span class="eyebrow">Athkar 360 · Android</span>
+            <div class="app-id">
+              <img src="/athkar360/img/icon-256.webp" width="64" height="64" alt="" />
+              <div><b>Athkar 360</b><span>روحانيات · Android</span></div>
             </div>
-            <h1 id="app-title"><span class="grad">رفيقك</span><br /><span class="red">الروحي</span><span class="grad"> اليومي.</span></h1>
+            <h1 class="display" id="app-title">رفيقك الروحي اليومي.</h1>
             <p class="lead">
               أذكار الصباح والمساء، وأذكار بعد الصلاة، وقبل النوم، وعند الاستيقاظ، وفي السفر — مع عدّاد وسبحة وتذكيرات لطيفة. كل شيء يعمل دون اتصال، بلا حساب ولا إعلانات.
             </p>
-            <div class="ctas">
-              <a class="btn btn-primary" data-when="live" hidden data-asset="arm64-v8a" href="#download">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
+            <div class="actions">
+              <a class="btn btn-app" data-when="live" hidden data-asset="arm64-v8a" aria-disabled="true" href="#download">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
                 تنزيل لنظام Android
               </a>
-              <a class="btn btn-glass" data-when="live" hidden href="#download">كل خيارات التنزيل</a>
-              <a class="btn btn-primary" data-when="soon" href="#download">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8" /><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0" /></svg>
-                أعلمني عند الإطلاق
+              <a class="btn btn-app" data-when="beta" hidden href="#download">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
+                جرّب النسخة التجريبية العامة
               </a>
-              <a class="btn btn-glass" data-when="soon" href="#features">اكتشف ما فيه</a>
+              <a class="btn btn-app" data-when="soon" href="#download">أعلمني عند الإطلاق</a>
+              <a class="btn btn-quiet" href="#features">اكتشف ما فيه</a>
             </div>
-            <div class="release-meta">
-              <span data-when="live" hidden><i class="status-dot live" aria-hidden="true"></i><span data-version></span></span>
-              <span data-when="live" hidden data-published></span>
-              <span data-when="soon"><i class="status-dot" aria-hidden="true"></i>الإصدار العام الأول في المراجعة النهائية</span>
-              <span>مجاني · Android 7.0 وما بعده</span>
+            <div class="facts">
+              <span data-when="live beta" hidden><span class="badge" data-when="live" hidden>متاح</span><span class="badge beta" data-when="beta" hidden>نسخة تجريبية عامة</span> <span data-version></span></span>
+              <span>مجاني</span>
+              <span><bdi dir="ltr">Android 7.0</bdi> وما بعده</span>
+              <span>العربية · الإنجليزية · الفرنسية</span>
             </div>
           </div>
-
-          <div class="fan" aria-hidden="true">
-            <div class="phone"><img src="/athkar360/img/collection-dark.webp" alt="" width="390" height="844" /></div>
-            <div class="phone"><img src="/athkar360/img/home-dark.webp" alt="" width="390" height="844" fetchpriority="high" /></div>
-            <div class="phone"><img src="/athkar360/img/reader-dark.webp" alt="" width="390" height="844" /></div>
+          <div class="hero-devices" aria-hidden="true">
+            <div class="device">
+              <picture>
+                <source srcset="/athkar360/img/reader-dark.webp" media="(prefers-color-scheme: dark)" />
+                <img src="/athkar360/img/reader.webp" width="390" height="844" alt="" />
+              </picture>
+            </div>
+            <div class="device">
+              <picture>
+                <source srcset="/athkar360/img/home-dark.webp" media="(prefers-color-scheme: dark)" />
+                <img src="/athkar360/img/home.webp" width="390" height="844" alt="" fetchpriority="high" />
+              </picture>
+            </div>
           </div>
         </div>
-        <div class="vignette"></div>
       </section>
 
-      <section id="features" aria-labelledby="features-title">
+      <section id="features" class="band" aria-labelledby="features-title">
         <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">المزايا</span>
-            <h2 id="features-title"><span class="grad">كل ما تحتاجه.</span><br /><span class="grad">ولا شيء زائد.</span></h2>
+          <div class="section-head">
+            <h2 class="h2" id="features-title">كل ما تحتاجه. ولا شيء زائد.</h2>
             <p class="lead">صُمّم ليكون هادئًا وسريع الاستخدام، فيتنحّى التطبيق جانبًا ويأتي الذكر أولًا.</p>
           </div>
-          <div class="cards three reveal">
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg></div>
+          <div class="grid three">
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg></div>
               <h3>أذكار الصباح والمساء</h3>
               <p>الأذكار اليومية كما جمعها كتاب «حصن المسلم»، إضافةً إلى أذكار ما بعد الصلاة، وقبل النوم، وعند الاستيقاظ، وفي السفر.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v16a2 2 0 0 0-2-2H3z" /><path d="M21 5a2 2 0 0 0-2-2h-5a2 2 0 0 0-2 2v16a2 2 0 0 1 2-2h7z" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z" /></svg></div>
               <h3>قارئ مع عدّاد</h3>
               <p>اقرأ كل ذكر مع ترجمته، والمس الشاشة لعدّ التكرارات والانتقال تلقائيًا إلى التالي. والتراجع بلمسة واحدة.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="3" /></svg></div>
               <h3>السبحة</h3>
               <p>عُدّ أذكارك بعبارات جاهزة أو بعباراتك الخاصة، وحدّد هدفًا، وتابع مجموع اليوم والمجموع الكلي.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8" /><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0" /></svg></div>
               <h3>تذكيرات لطيفة</h3>
               <p>تذكيرات محلية في الأوقات التي تختارها. لا يُطلب الإذن إلا عند تفعيل تذكير.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></svg></div>
               <h3>العربية والإنجليزية والفرنسية</h3>
               <p>تبقى الأذكار دائمًا بالعربية، مع الترجمة والنقل الصوتي. والواجهة بلغتك.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5h16v2M9 19h6M12 5v14" /></svg></div>
               <h3>قراءة مريحة</h3>
               <p>حجم النص العربي وتباعد الأسطر قابلان للتعديل، مع سمة فاتحة وداكنة، ومفضلة، وبحث دون اتصال.</p>
             </article>
@@ -152,129 +157,85 @@
         </div>
       </section>
 
-      <section aria-labelledby="gallery-title" style="padding-top: 0">
+      <section aria-labelledby="gallery-title">
         <div class="wrap">
-          <div class="row-head reveal">
-            <h2 id="gallery-title">نظرة أقرب</h2>
-            <p>اسحب للاستكشاف</p>
+          <div class="section-head row">
+            <h2 class="h2" id="gallery-title">نظرة أقرب</h2>
+            <p class="muted">اسحب للاستكشاف</p>
           </div>
-          <div class="gallery reveal" tabindex="0" aria-label="لقطات شاشة من Athkar 360">
-            <figure>
-              <div class="phone"><img src="/athkar360/img/home-dark.webp" alt="الشاشة الرئيسية: تقدّم اليوم والأذكار المقترحة" width="390" height="844" /></div>
-              <figcaption><strong>الرئيسية</strong>يومك في لمحة</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/athkar360/img/collection-dark.webp" alt="مجموعة أذكار الصباح مع كل ذكر وتقدّمه" width="390" height="844" /></div>
-              <figcaption><strong>المجموعات</strong>كل الأذكار بالترتيب</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/athkar360/img/reader-dark.webp" alt="القارئ يعرض ذكرًا بالعربية مع ترجمته الإنجليزية وعدّادًا" width="390" height="844" /></div>
-              <figcaption><strong>القارئ</strong>النص العربي، الترجمة، العدّاد</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/athkar360/img/tasbih-dark.webp" alt="عدّاد السبحة عند 21 من 33" width="390" height="844" /></div>
-              <figcaption><strong>السبحة</strong>عُدّ مع هدف</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/athkar360/img/home.webp" alt="الشاشة الرئيسية بالسمة الفاتحة" width="390" height="844" /></div>
-              <figcaption><strong>السمة الفاتحة</strong>مشرقة وواضحة نهارًا</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/athkar360/img/reminders.webp" alt="إعدادات التذكير لأذكار الصباح والمساء" width="390" height="844" /></div>
-              <figcaption><strong>التذكيرات</strong>في الأوقات التي تختارها</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/athkar360/img/settings.webp" alt="الإعدادات: اللغة والمظهر وخيارات القراءة" width="390" height="844" /></div>
-              <figcaption><strong>الإعدادات</strong>اللغة، السمة، القراءة</figcaption>
-            </figure>
+          <div class="screens" tabindex="0" aria-label="لقطات شاشة من Athkar 360">
+            <figure><img src="/athkar360/img/home.webp" alt="الشاشة الرئيسية: تقدّم اليوم والأذكار المقترحة" width="390" height="844" loading="lazy" /><figcaption><strong>الرئيسية</strong>يومك في لمحة</figcaption></figure>
+            <figure><img src="/athkar360/img/collection.webp" alt="مجموعة أذكار الصباح مع كل ذكر وتقدّمه" width="390" height="844" loading="lazy" /><figcaption><strong>المجموعات</strong>كل الأذكار بالترتيب</figcaption></figure>
+            <figure><img src="/athkar360/img/reader.webp" alt="القارئ يعرض ذكرًا بالعربية مع ترجمته الإنجليزية وعدّادًا" width="390" height="844" loading="lazy" /><figcaption><strong>القارئ</strong>النص العربي، الترجمة، العدّاد</figcaption></figure>
+            <figure><img src="/athkar360/img/tasbih.webp" alt="عدّاد السبحة" width="390" height="844" loading="lazy" /><figcaption><strong>السبحة</strong>عُدّ مع هدف</figcaption></figure>
+            <figure><img src="/athkar360/img/home-dark.webp" alt="الشاشة الرئيسية بالسمة الداكنة" width="390" height="844" loading="lazy" /><figcaption><strong>السمة الداكنة</strong>مريحة للعين ليلًا</figcaption></figure>
+            <figure><img src="/athkar360/img/reminders.webp" alt="إعدادات التذكير لأذكار الصباح والمساء" width="390" height="844" loading="lazy" /><figcaption><strong>التذكيرات</strong>في الأوقات التي تختارها</figcaption></figure>
+            <figure><img src="/athkar360/img/settings.webp" alt="الإعدادات: اللغة والمظهر وخيارات القراءة" width="390" height="844" loading="lazy" /><figcaption><strong>الإعدادات</strong>اللغة، السمة، القراءة</figcaption></figure>
           </div>
         </div>
       </section>
 
-      <section id="privacy" aria-labelledby="privacy-title">
+      <section id="privacy" class="band" aria-labelledby="privacy-title">
         <div class="wrap split">
-          <div class="section-head reveal" style="margin-bottom: 0">
-            <span class="eyebrow">الخصوصية</span>
-            <h2 id="privacy-title"><span class="grad">خصوصيتك</span><br /><span class="red">مضمونة بالتصميم.</span></h2>
+          <div class="section-head" style="margin: 0">
+            <h2 class="h2" id="privacy-title">خصوصيتك مضمونة بالتصميم.</h2>
             <p class="lead">ذكرك أمر شخصي، وقد صُمّم Athkar 360 ليبقى كذلك.</p>
-            <p><a href="/ar/athkar360/privacy/">اقرأ سياسة الخصوصية كاملة ←</a></p>
+            <a class="link-arrow" href="/ar/athkar360/privacy/">اقرأ سياسة الخصوصية</a>
           </div>
-          <ul class="checklist reveal">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>لا حساب، ولا إعلانات، ولا تحليلات</strong>لا شيء تسجّل فيه، ولا شيء يراقب ما تفعله.</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>بياناتك تبقى على جهازك</strong>المفضلة والتقدّم وجلسات السبحة والتفضيلات تُحفظ محليًا.</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>لا أذونات حساسة</strong>لا وصول إلى موقعك أو جهات اتصالك أو الكاميرا أو الميكروفون.</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>طلب واحد اختياري: التحقق من التحديثات</strong>مرة واحدة يوميًا يقرأ التطبيق ملفًا عامًا على هذا الموقع لمعرفة ما إذا كان هناك إصدار جديد. لا يُرسل أي شيء عنك، ويمكنك إيقافه.</div>
-            </li>
+          <ul class="plain checks">
+            <li><div><strong>لا حساب، ولا إعلانات، ولا تحليلات</strong><span>لا شيء تسجّل فيه، ولا شيء يراقب ما تفعله.</span></div></li>
+            <li><div><strong>بياناتك تبقى على جهازك</strong><span>المفضلة والتقدّم وجلسات السبحة والتفضيلات تُحفظ محليًا.</span></div></li>
+            <li><div><strong>لا أذونات حساسة</strong><span>لا وصول إلى موقعك أو جهات اتصالك أو الكاميرا أو الميكروفون.</span></div></li>
+            <li><div><strong>طلب واحد اختياري: التحقق من التحديثات</strong><span>مرة واحدة يوميًا يقرأ التطبيق ملفًا عامًا على هذا الموقع لمعرفة ما إذا كان هناك إصدار جديد. لا يُرسل أي شيء عنك، ويمكنك إيقافه.</span></div></li>
           </ul>
         </div>
       </section>
 
-      <section id="download" aria-labelledby="download-title" style="padding-top: 0">
+      <section id="download" aria-labelledby="download-title">
         <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">التنزيل</span>
-            <h2 id="download-title"><span class="grad">احصل على Athkar 360.</span></h2>
-            <p class="lead">مجاني، ولا يحتاج إلى حساب في متجر. بعد التثبيت، يحدّث التطبيق نفسه بنفسه.</p>
+          <div class="section-head">
+            <h2 class="h2" id="download-title">احصل على Athkar 360</h2>
+            <p class="lead" data-when="live">مجاني، ولا يحتاج إلى حساب في متجر. بعد التثبيت، يحدّث التطبيق نفسه بنفسه.</p>
+            <p class="lead" data-when="beta" hidden>
+              الإصدار 1.0 في نسخة تجريبية عامة: التطبيق مكتمل وفي المراجعة النهائية. ثبّته الآن وسيحدّث نفسه إلى الإصدار النهائي.
+            </p>
           </div>
 
-          <div class="notice reveal" data-when="soon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
-            <div>
-              <strong>الإصدار العام الأول على وشك الجاهزية.</strong>
-              <p>يخضع المحتوى لمراجعة أخيرة قبل الإصدار. ستظهر روابط التنزيل هنا فور نشر الإصدار 1.0.</p>
-              <p>
-                هل تريد أن تعرف لحظة صدوره؟ على GitHub، افتح مستودع الإصدارات واختر <strong dir="ltr">Watch › Custom › Releases</strong>: ستصلك إشعارة واحدة لكل إصدار جديد، لا أكثر.
-              </p>
-              <div class="ctas">
-                <a class="btn btn-primary" href="https://github.com/yallapps/athkar360-releases">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8" /><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0" /></svg>
-                  تابع الإصدارات على GitHub
-                </a>
-              </div>
-            </div>
+          <div class="notice" data-when="soon" hidden>
+            <h3>الإصدار العام الأول على وشك الجاهزية.</h3>
+            <p>ستظهر روابط التنزيل هنا فور نشر الإصدار 1.0.</p>
+            <p>
+              هل تريد أن تعرف لحظة صدوره؟ على GitHub، افتح مستودع الإصدارات واختر <strong dir="ltr">Watch › Custom › Releases</strong>: ستصلك إشعارة واحدة لكل إصدار جديد، لا أكثر.
+            </p>
+            <div class="actions"><a class="btn btn-quiet" href="https://github.com/yallapps/athkar360-releases">تابع الإصدارات على GitHub</a></div>
           </div>
 
-          <div class="download-grid" data-when="live" hidden>
+          <div class="download" data-when="live beta" hidden>
             <div class="files">
-              <div class="file recommended">
+              <div class="file">
                 <div>
-                  <h3>معظم الهواتف والأجهزة اللوحية <span class="chip hot">موصى به</span></h3>
+                  <h3>معظم الهواتف والأجهزة اللوحية <span class="badge live">موصى به</span></h3>
                   <p>64 بت (arm64-v8a) — كل الأجهزة تقريبًا من السنوات الأخيرة.</p>
                 </div>
-                <a class="btn btn-primary" data-asset="arm64-v8a" aria-disabled="true" href="#">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
-                  تنزيل
-                </a>
+                <a class="btn btn-app" data-asset="arm64-v8a" aria-disabled="true" href="#">تنزيل</a>
               </div>
               <div class="file">
                 <div>
                   <h3>الأجهزة الأقدم</h3>
                   <p>32 بت (armeabi-v7a). جرّب هذا الملف إذا لم يُثبَّت الملف الموصى به.</p>
                 </div>
-                <a class="btn btn-glass" data-asset="armeabi-v7a" aria-disabled="true" href="#">تنزيل</a>
+                <a class="btn btn-quiet" data-asset="armeabi-v7a" aria-disabled="true" href="#">تنزيل</a>
               </div>
               <div class="file">
                 <div>
                   <h3>لست متأكدًا؟</h3>
                   <p>ملف شامل: يعمل على كل الأجهزة المدعومة، لكنه أكبر حجمًا.</p>
                 </div>
-                <a class="btn btn-glass" data-asset="universal" aria-disabled="true" href="#">تنزيل</a>
+                <a class="btn btn-quiet" data-asset="universal" aria-disabled="true" href="#">تنزيل</a>
               </div>
-              <p class="muted-link"><span data-version></span> · <a data-release-link href="https://github.com/yallapps/athkar360-releases/releases">ملاحظات الإصدار وكل الملفات</a></p>
+              <div class="files-foot"><span data-version></span> · <span data-published></span> · <a data-release-link href="https://github.com/yallapps/athkar360-releases/releases">ملاحظات الإصدار وكل الملفات</a></div>
             </div>
-
-            <div style="display: grid; gap: 16px">
+            <div class="grid">
               <div class="panel">
                 <h3>طريقة التثبيت</h3>
                 <ol>
@@ -285,23 +246,23 @@
               </div>
               <div class="panel">
                 <h3>تحقّق من التنزيل</h3>
-                <p class="small">بصمة SHA-256 للملف الموصى به:</p>
+                <p class="small muted">بصمة SHA-256 للملف الموصى به</p>
                 <div class="code" data-sha="arm64-v8a">—</div>
-                <p class="small">كل إصدار موقَّع بهذه الشهادة (SHA-256):</p>
+                <p class="small muted">شهادة التوقيع (SHA-256)، وهي نفسها في كل إصدار</p>
                 <div class="code">37:E8:EA:A4:D8:5C:4E:8D:64:EF:FF:EF:50:01:52:E6:D0:B4:3E:48:08:B3:6D:13:DB:93:B0:4A:AC:C9:BF:16</div>
+                <a class="link-arrow small" href="/security/">كيف تتحقق من ملف</a>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="faq" aria-labelledby="faq-title" style="padding-top: 0">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">أسئلة</span>
-            <h2 id="faq-title"><span class="grad">من المفيد أن تعرف.</span></h2>
+      <section id="faq" style="padding-top: 0" aria-labelledby="faq-title">
+        <div class="narrow">
+          <div class="section-head">
+            <h2 class="h2" id="faq-title">أسئلة</h2>
           </div>
-          <div class="faq reveal">
+          <div class="faq">
             <details>
               <summary>هل Athkar 360 مجاني فعلًا؟</summary>
               <p>نعم. لا توجد نسخة مدفوعة، ولا اشتراك، ولا مشتريات داخل التطبيق، ولا إعلانات.</p>
@@ -335,12 +296,32 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span data-year>2026</span> YallApps · Independent app studio</span>
-        <nav aria-label="تذييل الصفحة">
-          <a href="/ar/">كل التطبيقات</a>
-          <a href="/ar/athkar360/privacy/">سياسة الخصوصية</a>
-          <a href="https://github.com/yallapps/athkar360-releases/releases">الإصدارات</a>
-        </nav>
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/ar/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>استوديو تطبيقات مستقل. تطبيقات لأنظمة Android وWindows وLinux، بلا إعلانات ولا تتبّع.</p>
+          </div>
+          <div>
+            <h2>Athkar 360</h2>
+            <ul>
+              <li><a href="#download">التنزيل</a></li>
+              <li><a href="/ar/athkar360/privacy/">سياسة الخصوصية</a></li>
+              <li><a href="https://github.com/yallapps/athkar360-releases/releases">سجل الإصدارات</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>الاستوديو</h2>
+            <ul>
+              <li><a href="/ar/">كل التطبيقات</a></li>
+              <li><a href="/about/">عن الاستوديو</a></li>
+              <li><a href="/security/">الأمان</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>لا ملفات تعريف ارتباط. لا تحليلات.</span>
+        </div>
       </div>
     </footer>
   </body>

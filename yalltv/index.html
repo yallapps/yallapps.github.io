@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>YallTV — Your sources, beautifully played | YallApps</title>
     <meta name="description" content="YallTV: a free, open-source media player for Android TV, Google TV, Fire TV, phones and tablets. Bring your own M3U playlists, Xtream Codes accounts and XMLTV guides. No account, no ads, no tracking." />
     <link rel="canonical" href="https://yallapps.github.io/yalltv/" />
-    <meta name="theme-color" content="#07051a" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="YallApps" />
     <meta property="og:title" content="YallTV — Your sources, beautifully played" />
@@ -19,25 +19,8 @@
     <link rel="apple-touch-icon" href="/yalltv/img/apple-touch-icon.png" />
     <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css" />
-    <script src="/assets/site.js" defer></script>
-    <style>
-      /* TV screens (16:9) for the hero and the gallery. */
-      .tv-art { display: grid; place-items: center; }
-      .tv-frame {
-        width: 100%; aspect-ratio: 16 / 9; border-radius: clamp(10px, 1.4vw, 18px); overflow: hidden;
-        background: #0b0f1e; border: 1px solid rgba(196, 168, 255, 0.22);
-        box-shadow: 0 40px 120px -30px var(--brand-glow), inset 0 1px 0 rgba(255, 255, 255, 0.06);
-      }
-      .tv-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
-      .tv-art .tv-frame { width: min(100%, 620px); }
-      .tv-art .stand { width: 22%; height: 10px; margin-top: 14px; border-radius: 99px; background: rgba(196, 168, 255, 0.18); }
-      .tv-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
-      .tv-gallery figure { margin: 0; }
-      .tv-gallery figcaption { margin-top: 10px; color: var(--muted, #a3a3b5); font-size: 0.95rem; }
-      .tv-gallery figcaption strong { display: block; color: var(--text, #fff); }
-      @media (max-width: 720px) { .tv-gallery { grid-template-columns: 1fr; } }
-    </style>
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -59,97 +42,91 @@
 
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="/" aria-label="YallApps home">
-          <img src="/assets/img/yallapps-mark.svg" width="32" height="32" alt="" />
-          YallApps
-        </a>
-        <nav class="nav" aria-label="Main">
-          <a class="nav-link" href="#features">Features</a>
-          <a class="nav-link" href="#privacy">Privacy</a>
-          <a class="nav-link" href="#faq">FAQ</a>
-          <a class="btn btn-primary" href="#download" data-when="live" hidden>Download</a>
-          <a class="btn btn-primary" href="#download" data-when="soon">Get notified</a>
+        <a class="brand" href="/" aria-label="YallApps home"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="#features">Features</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#download">Download</a>
+          <a href="#faq">FAQ</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="billboard app-hero" aria-labelledby="app-title">
+      <section class="app-hero" aria-labelledby="app-title">
         <div class="wrap">
           <div class="copy">
-            <div class="title-row">
-              <img src="/yalltv/img/icon-256.webp" width="76" height="76" alt="YallTV icon" />
-              <span class="eyebrow">YallTV · Android TV &amp; mobile</span>
+            <div class="app-id">
+              <img src="/yalltv/img/icon-256.webp" width="64" height="64" alt="" />
+              <div><b>YallTV</b><span>Media player · Android TV &amp; mobile</span></div>
             </div>
-            <h1 id="app-title"><span class="grad">Your sources.</span><br /><span class="grad">Beautifully </span><span class="red">played.</span></h1>
+            <h1 class="display" id="app-title">Your sources, beautifully played.</h1>
             <p class="lead">
-              A free, open-source player for Android TV, Google TV, Fire TV, phones and tablets. Add your own playlists, Xtream Codes
-              accounts and TV guides, and enjoy live TV, movies and series with an interface built for the remote. No account, no ads,
-              no tracking.
+              A free, open-source player for Android TV, Google TV, Fire TV, phones and tablets. Add your own playlists, Xtream Codes accounts and TV guides, and enjoy live TV, movies and series with an interface built for the remote. No account, no ads, no tracking.
             </p>
-            <div class="ctas">
-              <a class="btn btn-primary" data-when="live" hidden data-asset="universal" href="#download">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
+            <div class="actions">
+              <a class="btn btn-app" data-when="live" hidden data-asset="universal" aria-disabled="true" href="#download">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
                 Download for Android
               </a>
-              <a class="btn btn-glass" data-when="live" hidden href="#download">Install on a TV</a>
-              <a class="btn btn-primary" data-when="soon" href="#download">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8" /><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0" /></svg>
-                Get notified at launch
+              <a class="btn btn-app" data-when="beta" hidden data-asset="universal" aria-disabled="true" href="#download">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
+                Try the public beta
               </a>
-              <a class="btn btn-glass" href="https://github.com/yallapps/yalltv">Source code</a>
+              <a class="btn btn-app" data-when="soon" href="#download">Get notified at launch</a>
+              <a class="btn btn-quiet" href="#download">Install on a TV</a>
+              <a class="btn btn-quiet" href="https://github.com/yallapps/yalltv">Source code</a>
             </div>
-            <div class="release-meta">
-              <span data-when="live" hidden><i class="status-dot live" aria-hidden="true"></i><span data-version></span></span>
-              <span data-when="live" hidden data-published></span>
-              <span data-when="soon"><i class="status-dot" aria-hidden="true"></i>First public release coming soon</span>
-              <span>Free · Open source (GPL-3.0) · Android 7.0 and later</span>
+            <div class="facts">
+              <span data-when="live beta" hidden><span class="badge" data-when="live" hidden>Available</span><span class="badge beta" data-when="beta" hidden>Public beta</span> <span data-version></span></span>
+              <span>Free</span>
+              <span>Open source (GPL-3.0)</span>
+              <span>Android 7.0 and later</span>
             </div>
           </div>
-
-          <div class="tv-art" aria-hidden="true">
-            <div class="tv-frame"><img src="/yalltv/img/tv-home.webp" alt="" width="1280" height="720" fetchpriority="high" /></div>
-            <div class="stand"></div>
+          <div class="hero-devices" aria-hidden="true">
+            <div class="window bare"><img src="/yalltv/img/tv-home.webp" width="1280" height="720" alt="" fetchpriority="high" /></div>
           </div>
         </div>
-        <div class="vignette"></div>
       </section>
 
-      <section id="features" aria-labelledby="features-title">
+      <section id="features" class="band" aria-labelledby="features-title">
         <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">Features</span>
-            <h2 id="features-title"><span class="grad">Everything you watch.</span><br /><span class="grad">One calm place.</span></h2>
+          <div class="section-head">
+            <h2 class="h2" id="features-title">Everything you watch, in one calm place.</h2>
             <p class="lead">Designed first for the TV remote, with a real touch interface on phones and tablets.</p>
           </div>
-          <div class="cards three reveal">
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" /></svg></div>
+          <div class="grid three">
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" /></svg></div>
               <h3>Bring your own sources</h3>
               <p>M3U and M3U8 playlists by link or file, Xtream Codes accounts and XMLTV guides. Large playlists import fast, and a failed refresh never wipes what you had.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2" /><path d="M8 21h8M12 17v4" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2" /><path d="M8 21h8M12 17v4" /></svg></div>
               <h3>Live TV and guide</h3>
               <p>Categories, favorites and what's on now and next. A full TV guide with smart channel matching, and a manual fix when a channel is missed.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M7 3v18M17 3v18M3 7.5h4M17 7.5h4M3 12h18M3 16.5h4M17 16.5h4" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M7 3v18M17 3v18M3 7.5h4M17 7.5h4M3 12h18M3 16.5h4M17 16.5h4" /></svg></div>
               <h3>Movies and series</h3>
               <p>Posters, details, seasons and episodes. Resume where you stopped, continue watching from Home, and jump to the next episode automatically.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4" /><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11l2 2 4-4" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4" /><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11l2 2 4-4" /></svg></div>
               <h3>Profiles and parental controls</h3>
               <p>Up to six profiles with their own favorites and history, kids profiles, a PIN, locked categories and an adult content filter.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg></div>
               <h3>Search everything</h3>
               <p>One search across channels, categories, movies, series and programmes, insensitive to accents and case.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" /><path d="m9 12 2 2 4-4" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" /><path d="m9 12 2 2 4-4" /></svg></div>
               <h3>Diagnostics that help</h3>
               <p>Import reports, content statistics and an on-demand check of your streams, with clear messages when something does not play.</p>
             </article>
@@ -157,99 +134,63 @@
         </div>
       </section>
 
-      <section aria-labelledby="gallery-title" style="padding-top: 0">
+      <section aria-labelledby="gallery-title">
         <div class="wrap">
-          <div class="row-head reveal">
-            <h2 id="gallery-title">A closer look</h2>
-            <p>On a TV, with a fictional demo catalogue</p>
+          <div class="section-head row">
+            <h2 class="h2" id="gallery-title">A closer look</h2>
+            <p class="muted">On a TV, with a fictional demo catalogue</p>
           </div>
-          <div class="tv-gallery reveal">
-            <figure>
-              <div class="tv-frame"><img src="/yalltv/img/tv-home.webp" alt="Home screen on a TV: watch live TV, open the guide, browse movies, series and sources" width="1280" height="720" loading="lazy" /></div>
-              <figcaption><strong>Home</strong>Everything one press away</figcaption>
-            </figure>
-            <figure>
-              <div class="tv-frame"><img src="/yalltv/img/tv-guide.webp" alt="Programme guide: a time grid of channels and programmes with category filters" width="1280" height="720" loading="lazy" /></div>
-              <figcaption><strong>Guide</strong>What's on, channel by channel</figcaption>
-            </figure>
-            <figure>
-              <div class="tv-frame"><img src="/yalltv/img/tv-live-player.webp" alt="Live player: channel name, current programme with progress, next programme and remote controls" width="1280" height="720" loading="lazy" /></div>
-              <figcaption><strong>Live player</strong>Now and next, without leaving the picture</figcaption>
-            </figure>
-            <figure>
-              <div class="tv-frame"><img src="/yalltv/img/tv-sources.webp" alt="Sources screen: a demo playlist with its import report and refresh, guide, diagnostics and delete actions" width="1280" height="720" loading="lazy" /></div>
-              <figcaption><strong>Sources</strong>Clear import reports and diagnostics</figcaption>
-            </figure>
+          <div class="shots" role="group" aria-label="Screenshots of YallTV">
+            <figure><img src="/yalltv/img/tv-home.webp" alt="Home screen on a TV: watch live TV, open the guide, browse movies, series and sources" width="1280" height="720" loading="lazy" /><figcaption><strong>Home</strong>Everything one press away</figcaption></figure>
+            <figure><img src="/yalltv/img/tv-guide.webp" alt="Programme guide: a time grid of channels and programmes with category filters" width="1280" height="720" loading="lazy" /><figcaption><strong>Guide</strong>What's on, channel by channel</figcaption></figure>
+            <figure><img src="/yalltv/img/tv-live-player.webp" alt="Live player: channel name, current programme with progress, next programme and remote controls" width="1280" height="720" loading="lazy" /><figcaption><strong>Live player</strong>Now and next, without leaving the picture</figcaption></figure>
+            <figure><img src="/yalltv/img/tv-sources.webp" alt="Sources screen: a demo playlist with its import report and refresh, guide, diagnostics and delete actions" width="1280" height="720" loading="lazy" /><figcaption><strong>Sources</strong>Clear import reports and diagnostics</figcaption></figure>
           </div>
         </div>
       </section>
 
-      <section id="privacy" aria-labelledby="privacy-title">
+      <section id="privacy" class="band" aria-labelledby="privacy-title">
         <div class="wrap split">
-          <div class="section-head reveal" style="margin-bottom: 0">
-            <span class="eyebrow">Privacy</span>
-            <h2 id="privacy-title"><span class="grad">Your playlist</span><br /><span class="red">stays yours.</span></h2>
+          <div class="section-head" style="margin: 0">
+            <h2 class="h2" id="privacy-title">Your playlist stays yours.</h2>
             <p class="lead">"What's the catch?" There is none, and you don't have to take our word for it: the code is public.</p>
-            <p><a href="/yalltv/privacy/">Read the full privacy policy →</a></p>
+            <a class="link-arrow" href="/yalltv/privacy/">Read the privacy policy</a>
           </div>
-          <ul class="checklist reveal">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>Credentials go to your provider only</strong>Your playlist links and passwords are never sent to YallApps. Passwords are encrypted on the device.</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>No account, no ads, no analytics</strong>Open the app and add a source. Nothing watches what you watch.</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>Open source, GPL-3.0</strong>Every line is on <a href="https://github.com/yallapps/yalltv">GitHub</a>. Check it, build it yourself, or report anything that looks off.</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>One optional request: the update check</strong>Once a day the app reads a public file on this site to see if a new version exists. Nothing about you is sent, and you can turn it off.</div>
-            </li>
+          <ul class="plain checks">
+            <li><div><strong>Credentials go to your provider only</strong><span>Your playlist links and passwords are never sent to YallApps. Passwords are encrypted on the device.</span></div></li>
+            <li><div><strong>No account, no ads, no analytics</strong><span>Open the app and add a source. Nothing watches what you watch.</span></div></li>
+            <li><div><strong>Open source, GPL-3.0</strong><span>Every line is on <a href="https://github.com/yallapps/yalltv">GitHub</a>. Check it, build it yourself, or report anything that looks off.</span></div></li>
+            <li><div><strong>One optional request: the update check</strong><span>Once a day the app reads a public file on this site to see if a new version exists. Nothing about you is sent, and you can turn it off.</span></div></li>
           </ul>
         </div>
       </section>
 
-      <section id="download" aria-labelledby="download-title" style="padding-top: 0">
+      <section id="download" aria-labelledby="download-title">
         <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">Download</span>
-            <h2 id="download-title"><span class="grad">Get YallTV.</span></h2>
-            <p class="lead">One file for every device, free, with no store account needed. Once installed, the app keeps itself up to date.</p>
+          <div class="section-head">
+            <h2 class="h2" id="download-title">Get YallTV</h2>
+            <p class="lead" data-when="live">One file for every device, free, with no store account needed. Once installed, the app keeps itself up to date.</p>
+            <p class="lead" data-when="beta" hidden>YallTV is in public beta: one file for every device, free, with no store account needed. Install it now and the app keeps itself up to date, including to the final release.</p>
           </div>
 
-          <div class="notice reveal" data-when="soon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
-            <div>
-              <strong>The first public release is on its way.</strong>
-              <p>The download will appear here as soon as it is published.</p>
-              <p>
-                Want to know the moment it lands? On GitHub, open the repository and choose <strong>Watch › Custom › Releases</strong>:
-                you get one notification per new version, nothing else.
-              </p>
-              <div class="ctas">
-                <a class="btn btn-primary" href="https://github.com/yallapps/yalltv">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8" /><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0" /></svg>
-                  Watch releases on GitHub
-                </a>
-              </div>
-            </div>
+          <div class="notice" data-when="soon" hidden>
+            <h3>The first public release is on its way.</h3>
+            <p>The download will appear here as soon as it is published.</p>
+            <p>
+              Want to know the moment it lands? On GitHub, open the repository and choose <strong>Watch › Custom › Releases</strong>:
+              you get one notification per new version, nothing else.
+            </p>
+            <div class="actions"><a class="btn btn-quiet" href="https://github.com/yallapps/yalltv">Watch releases on GitHub</a></div>
           </div>
 
-          <div class="download-grid" data-when="live" hidden>
+          <div class="download" data-when="live beta" hidden>
             <div class="files">
-              <div class="file recommended">
+              <div class="file">
                 <div>
-                  <h3>Every device <span class="chip hot">One file</span></h3>
+                  <h3>Every device <span class="badge live">One file</span></h3>
                   <p>Android TV, Google TV, Fire TV, phones and tablets running Android 7.0 or later.</p>
                 </div>
-                <a class="btn btn-primary" data-asset="universal" aria-disabled="true" href="#">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
-                  Download
-                </a>
+                <a class="btn btn-app" data-asset="universal" aria-disabled="true" href="#">Download</a>
               </div>
               <div class="file">
                 <div>
@@ -257,10 +198,9 @@
                   <p>In the <strong>Downloader</strong> app, enter <strong>yallapps.github.io/yalltv/android</strong>: it always points to the latest version.</p>
                 </div>
               </div>
-              <p class="muted-link"><span data-version></span> · <a data-release-link href="https://github.com/yallapps/yalltv/releases">Release notes and all files</a></p>
+              <div class="files-foot"><span data-version></span> · <span data-published></span> · <a data-release-link href="https://github.com/yallapps/yalltv/releases">Release notes and all files</a></div>
             </div>
-
-            <div style="display: grid; gap: 16px">
+            <div class="grid">
               <div class="panel">
                 <h3>How to install</h3>
                 <ol>
@@ -271,39 +211,36 @@
               </div>
               <div class="panel">
                 <h3>Verify your download</h3>
-                <p class="small">SHA-256 of the file:</p>
+                <p class="small muted">SHA-256 of the file</p>
                 <div class="code" data-sha="universal">—</div>
-                <p class="small">Every release is signed with this certificate (SHA-256):</p>
+                <p class="small muted">Signing certificate (SHA-256), identical for every release</p>
                 <div class="code">69:85:42:85:1A:9B:14:57:0E:FF:F3:7E:D1:7B:B0:D9:8F:33:13:1A:73:05:AB:E8:AB:77:0E:13:CF:BE:A0:B1</div>
+                <a class="link-arrow small" href="/security/">How to check a file</a>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="support" aria-labelledby="support-title" style="padding-top: 0">
+      <section id="support" style="padding-top: 0" aria-labelledby="support-title">
         <div class="wrap">
-          <div class="notice reveal">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z" /></svg>
-            <div>
-              <strong id="support-title">Free, with no ads and no subscription.</strong>
-              <p>
-                YallTV is built independently. If you enjoy it, a voluntary donation helps pay for development time: donate on
-                <a href="https://ko-fi.com/yallapps">ko-fi.com/yallapps</a> or from <strong>Settings › Support YallTV</strong> in the app. Donations unlock nothing; every feature stays free for everyone.
-                Bug reports and ideas help just as much.
-              </p>
-            </div>
+          <div class="notice">
+            <h3 id="support-title">Free, with no ads and no subscription.</h3>
+            <p>
+              YallTV is built independently. If you enjoy it, a voluntary donation helps pay for development time: donate on
+              <a href="https://ko-fi.com/yallapps">ko-fi.com/yallapps</a> or from <strong>Settings › Support YallTV</strong> in the app. Donations unlock nothing; every feature stays free for everyone.
+              Bug reports and ideas help just as much.
+            </p>
           </div>
         </div>
       </section>
 
-      <section id="faq" aria-labelledby="faq-title" style="padding-top: 0">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">Questions</span>
-            <h2 id="faq-title"><span class="grad">Good to know.</span></h2>
+      <section id="faq" style="padding-top: 0" aria-labelledby="faq-title">
+        <div class="narrow">
+          <div class="section-head">
+            <h2 class="h2" id="faq-title">Questions</h2>
           </div>
-          <div class="faq reveal">
+          <div class="faq">
             <details>
               <summary>Does YallTV include channels?</summary>
               <p>No. YallTV is a player: it provides no channel, playlist or subscription. You add sources you are entitled to use, and the app plays them.</p>
@@ -339,12 +276,33 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span data-year>2026</span> YallApps · Independent app studio</span>
-        <nav aria-label="Footer">
-          <a href="/">All apps</a>
-          <a href="/yalltv/privacy/">Privacy policy</a>
-          <a href="https://github.com/yallapps/yalltv">Source code</a>
-        </nav>
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>Independent app studio. Apps for Android, Windows and Linux, without ads or tracking.</p>
+          </div>
+          <div>
+            <h2>YallTV</h2>
+            <ul>
+              <li><a href="#download">Download</a></li>
+              <li><a href="/yalltv/privacy/">Privacy policy</a></li>
+              <li><a href="https://github.com/yallapps/yalltv/releases">Release history</a></li>
+              <li><a href="https://github.com/yallapps/yalltv">Source code</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Studio</h2>
+            <ul>
+              <li><a href="/">All apps</a></li>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/security/">Security</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>No cookies. No analytics.</span>
+        </div>
       </div>
     </footer>
   </body>

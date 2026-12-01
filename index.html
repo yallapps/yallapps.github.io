@@ -1,32 +1,31 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>YallApps — Apps worth your attention</title>
-    <meta name="description" content="YallApps is an independent studio crafting premium mobile apps with no ads and no tracking. Download them directly — every file is signed and verifiable." />
+    <title>YallApps — Independent app studio</title>
+    <meta name="description" content="YallApps is an independent studio that designs and builds apps for Android, Windows and Linux. No ads, no tracking, and every download is signed and verifiable." />
     <link rel="canonical" href="https://yallapps.github.io/" />
     <link rel="alternate" hreflang="en" href="https://yallapps.github.io/" />
     <link rel="alternate" hreflang="fr" href="https://yallapps.github.io/fr/" />
     <link rel="alternate" hreflang="ar" href="https://yallapps.github.io/ar/" />
     <link rel="alternate" hreflang="x-default" href="https://yallapps.github.io/" />
-    <meta name="theme-color" content="#050506" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="YallApps" />
-    <meta property="og:title" content="YallApps — Apps worth your attention" />
-    <meta property="og:description" content="Premium mobile apps with no ads and no tracking." />
+    <meta property="og:title" content="YallApps — Independent app studio" />
+    <meta property="og:description" content="Apps for Android, Windows and Linux. No ads, no tracking, verifiable downloads." />
     <meta property="og:url" content="https://yallapps.github.io/" />
     <meta property="og:image" content="https://yallapps.github.io/assets/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="YallApps — Apps worth your attention" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css" />
-    <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -43,15 +42,15 @@
 
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="/" aria-label="YallApps home">
-          <img src="/assets/img/yallapps-mark.svg" width="32" height="32" alt="" />
-          YallApps
-        </a>
-        <nav class="nav" aria-label="Main">
-          <a class="nav-link" href="#apps">Apps</a>
-          <a class="nav-link" href="#principles">Principles</a>
-          <a class="btn btn-primary" href="#apps">Explore</a>
-          <span class="lang-switch">
+        <a class="brand" href="/" aria-label="YallApps home"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="/#apps">Apps</a>
+          <a href="/about/">Studio</a>
+          <a href="/security/">Security</a>
+          <span class="lang">
             <a href="/" lang="en" hreflang="en" aria-current="true">EN</a>
             <a href="/fr/" lang="fr" hreflang="fr">FR</a>
             <a href="/ar/" lang="ar" hreflang="ar">عربي</a>
@@ -61,256 +60,225 @@
     </header>
 
     <main id="main">
-      <section class="billboard home-hero" aria-labelledby="hero-title">
+      <section class="hero">
         <div class="wrap">
-          <span class="eyebrow">Independent app studio</span>
-          <h1 id="hero-title"><span class="grad">Apps worth</span><br /><span class="grad">your </span><span class="red">attention.</span></h1>
+          <span class="kicker"><i class="dot" aria-hidden="true"></i>Independent app studio</span>
+          <h1 class="display">Thoughtful apps, built to be trusted.</h1>
           <p class="lead">
-            We craft premium mobile apps that respect you: no ads, no tracking, and an account only when an app truly needs one. Download them straight from the source —
-            every release is signed and verifiable.
+            YallApps designs and builds apps for Android, Windows and Linux. No ads, no tracking, and every download is signed and
+            verifiable — straight from the source.
           </p>
-          <div class="ctas">
-            <a class="btn btn-primary" href="#apps">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" /></svg>
-              Browse the apps
-            </a>
-            <a class="btn btn-glass" href="#principles">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></svg>
-              Our principles
-            </a>
+          <div class="actions">
+            <a class="btn btn-primary" href="#apps">Explore the apps</a>
+            <a class="btn btn-quiet" href="/about/">About the studio</a>
           </div>
-          <div class="stats" aria-label="What we never do">
-            <div class="stat"><b>0</b><span>ADS</span></div>
-            <div class="stat"><b>0</b><span>TRACKERS</span></div>
-            <div class="stat"><b>0</b><span>DATA SOLD</span></div>
-            <div class="stat"><b class="red">100%</b><span>ON YOUR DEVICE</span></div>
+          <div class="hero-icons" aria-label="Our apps">
+            <a href="/athkar360/"><img src="/athkar360/img/icon-256.webp" width="56" height="56" alt="Athkar 360" /></a>
+            <a href="/nexnum/"><img src="/nexnum/img/icon-256.webp" width="56" height="56" alt="NexNum" /></a>
+            <a href="/yalltv/"><img src="/yalltv/img/icon-256.webp" width="56" height="56" alt="YallTV" /></a>
+            <a href="/powerbat360/"><img src="/powerbat360/img/icon-256.webp" width="56" height="56" alt="PowerBat360" /></a>
+            <a href="/devcorepilot/"><img src="/devcorepilot/img/icon-256.webp" width="56" height="56" alt="DevCorePilot" /></a>
           </div>
         </div>
-        <div class="vignette"></div>
       </section>
 
-      <section id="apps" aria-labelledby="featured-title" style="padding-top: 0">
+      <section id="apps" style="padding-top: 0" aria-labelledby="apps-title">
         <div class="wrap">
-          <div class="row-head reveal">
-            <h2 id="featured-title">Featured</h2>
+          <div class="section-head row">
+            <h2 class="h2" id="apps-title">Our apps</h2>
+            <p class="muted">Android · Windows · Linux</p>
           </div>
-          <a class="spotlight reveal" href="/athkar360/" data-app="athkar360" data-release="/athkar360" style="margin-top: 16px">
-            <div class="copy">
-              <div class="title-row">
-                <img src="/athkar360/img/icon-256.webp" width="68" height="68" alt="" />
-                <span class="eyebrow">Spirituality · Android</span>
-              </div>
-              <h2><span class="grad">Athkar 360</span></h2>
-              <p class="lead">Your daily spiritual companion: morning and evening remembrances, a counter, a tasbih and gentle reminders — fully offline.</p>
-              <div class="chips">
-                <span class="chip hot" data-when="live" hidden data-version></span>
-                <span class="chip hot" data-when="soon" hidden>Coming soon</span>
-                <span class="chip">Free</span>
-                <span class="chip">Offline</span>
-                <span class="chip">No account</span>
-              </div>
-              <div class="ctas">
-                <span class="btn btn-primary">
-                  Discover
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </span>
-              </div>
-            </div>
-            <div class="fan" aria-hidden="true">
-              <div class="phone"><img src="/athkar360/img/reader-dark.webp" alt="" width="390" height="844" loading="lazy" /></div>
-              <div class="phone"><img src="/athkar360/img/home-dark.webp" alt="" width="390" height="844" loading="lazy" /></div>
-              <div class="phone"><img src="/athkar360/img/tasbih-dark.webp" alt="" width="390" height="844" loading="lazy" /></div>
-            </div>
-          </a>
 
-          <!-- catalog:start (generated by tools/catalog.js) -->
-          <div class="row-head reveal" style="margin-top: clamp(56px, 7vw, 96px)">
-            <h2>All apps</h2>
-            <p>4 available · 8 in the studio</p>
-          </div>
-          <div class="cat-filter reveal" role="group" aria-label="Categories">
-            <button type="button" class="cat-btn" data-filter="all" aria-pressed="true">All<span class="n">12</span></button>
-            <button type="button" class="cat-btn" data-filter="spirituality" aria-pressed="false">Spirituality<span class="n">1</span></button>
-            <button type="button" class="cat-btn" data-filter="games" aria-pressed="false">Games<span class="n">3</span></button>
-            <button type="button" class="cat-btn" data-filter="health" aria-pressed="false">Health<span class="n">1</span></button>
-            <button type="button" class="cat-btn" data-filter="tools" aria-pressed="false">Tools<span class="n">3</span></button>
-            <button type="button" class="cat-btn" data-filter="family" aria-pressed="false">Family &amp; safety<span class="n">1</span></button>
-            <button type="button" class="cat-btn" data-filter="love" aria-pressed="false">Love &amp; couples<span class="n">2</span></button>
-            <button type="button" class="cat-btn" data-filter="finance" aria-pressed="false">Finance<span class="n">1</span></button>
-          </div>
-          <div class="catalog reveal">
-            <a class="poster" href="/athkar360/" data-app="athkar360" data-cat="spirituality">
-              <img src="/athkar360/img/home-dark.webp" alt="" width="390" height="844" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Spirituality</span>
-                <img class="icon" src="/athkar360/img/icon-256.webp" width="44" height="44" alt="" />
+          <div class="tiles">
+            <a class="tile wide" href="/athkar360/" data-app="athkar360">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/athkar360/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/athkar360" hidden></span><span class="badge">Android</span></div>
+                </div>
                 <h3>Athkar 360</h3>
-                <p>Daily remembrances, offline.</p>
+                <p>A calm daily companion for morning and evening adhkar, with a reader, a tasbih and gentle reminders. Fully offline.</p>
+                <span class="link-arrow">Discover Athkar 360</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="device">
+                  <picture>
+                    <source srcset="/athkar360/img/home-dark.webp" media="(prefers-color-scheme: dark)" />
+                    <img src="/athkar360/img/home.webp" width="390" height="844" alt="" loading="lazy" />
+                  </picture>
+                </div>
+                <div class="device">
+                  <picture>
+                    <source srcset="/athkar360/img/reader-dark.webp" media="(prefers-color-scheme: dark)" />
+                    <img src="/athkar360/img/reader.webp" width="390" height="844" alt="" loading="lazy" />
+                  </picture>
+                </div>
               </div>
             </a>
-            <a class="poster" href="/nexnum/" data-app="nexnum" data-cat="games">
-              <img src="/nexnum/img/play.webp" alt="" width="390" height="844" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Games</span>
-                <img class="icon" src="/nexnum/img/icon-256.webp" width="44" height="44" alt="" />
+
+            <a class="tile" href="/nexnum/" data-app="nexnum">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/nexnum/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/nexnum" hidden></span><span class="badge">Android</span></div>
+                </div>
                 <h3>NexNum</h3>
-                <p>The number duel: find theirs first.</p>
+                <p>The number duel: guess your opponent's number before they find yours.</p>
+                <span class="link-arrow">Discover NexNum</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="device"><img src="/nexnum/img/play.webp" width="390" height="844" alt="" loading="lazy" /></div>
               </div>
             </a>
-            <a class="poster" href="/powerbat360/" data-app="powerbat360" data-cat="tools">
-              <img src="/powerbat360/img/poster.webp" alt="" width="390" height="844" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Tools</span>
-                <img class="icon" src="/powerbat360/img/icon-256.webp" width="44" height="44" alt="" />
+
+            <a class="tile" href="/yalltv/" data-app="yalltv">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/yalltv/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/yalltv" hidden></span><span class="badge">Android TV</span></div>
+                </div>
+                <h3>YallTV</h3>
+                <p>Your own TV sources, beautifully played on Android TV and mobile.</p>
+                <span class="link-arrow">Discover YallTV</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="window bare"><img src="/yalltv/img/tv-home.webp" width="1280" height="720" alt="" loading="lazy" /></div>
+              </div>
+            </a>
+
+            <a class="tile" href="/powerbat360/" data-app="powerbat360">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/powerbat360/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/powerbat360" hidden></span><span class="badge">Windows</span></div>
+                </div>
                 <h3>PowerBat360</h3>
-                <p>Your battery coach for Windows.</p>
+                <p>Your battery coach for Windows laptops: health, history and automatic power profiles.</p>
+                <span class="link-arrow">Discover PowerBat360</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="window"><img src="/powerbat360/img/dashboard.webp" width="1440" height="978" alt="" loading="lazy" /></div>
               </div>
             </a>
-            <a class="poster" href="/devcorepilot/" data-app="devcorepilot" data-cat="tools">
-              <img src="/devcorepilot/img/poster.webp" alt="" width="390" height="844" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Tools</span>
-                <img class="icon" src="/devcorepilot/img/icon-256.webp" width="44" height="44" alt="" />
+
+            <a class="tile" href="/devcorepilot/" data-app="devcorepilot">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/devcorepilot/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/devcorepilot" hidden></span><span class="badge">Windows · Linux</span></div>
+                </div>
                 <h3>DevCorePilot</h3>
-                <p>Every AI coding agent, one local workspace.</p>
+                <p>Every AI coding agent in one local workspace. Open source.</p>
+                <span class="link-arrow">Discover DevCorePilot</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="window"><img src="/devcorepilot/img/dashboard.webp" width="1440" height="978" alt="" loading="lazy" /></div>
               </div>
             </a>
-            <div class="poster upcoming" data-cat="games" style="--glow: #3b82f6">
-              <img class="app-icon" src="/assets/img/apps/chess360.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Games</span>
-                <h3>Chess360</h3>
-                <p>Premium chess, offline against a strong engine.</p>
-                <span class="chip">Coming soon</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="games" style="--glow: #8b5cf6">
-              <img class="app-icon" src="/assets/img/apps/wuzzle.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Games</span>
-                <h3>Wuzzle</h3>
-                <p>Crack the hidden word from a clue.</p>
-                <span class="chip">Coming soon</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="health" style="--glow: #34d399">
-              <img class="app-icon" src="/assets/img/apps/calo360.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Health</span>
-                <h3>Calo360</h3>
-                <p>Calories, macros and habits, simply.</p>
-                <span class="chip">Coming soon</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="tools" style="--glow: #38bdf8">
-              <img class="app-icon" src="/assets/img/apps/scanfly360.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Tools</span>
-                <h3>ScanFly360</h3>
-                <p>Scan, organize and share documents, offline.</p>
-                <span class="chip">Coming soon</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="family" style="--glow: #22d3ee">
-              <img class="app-icon" src="/assets/img/apps/safe180.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Family &amp; safety</span>
-                <h3>Safe180</h3>
-                <p>Stay close. Stay safe.</p>
-                <span class="chip">Coming soon</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="love" style="--glow: #ec4899">
-              <img class="app-icon" src="/assets/img/apps/lovivup.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Love &amp; couples</span>
-                <h3>Lovivup</h3>
-                <p>Your next connection starts here.</p>
-                <span class="chip">Coming soon</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="love" style="--glow: #c084fc">
-              <img class="app-icon" src="/assets/img/apps/twinove.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Love &amp; couples</span>
-                <h3>Twinove</h3>
-                <p>Two hearts. One story.</p>
-                <span class="chip">Coming soon</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="finance" style="--glow: #f97316">
-              <img class="app-icon" src="/assets/img/apps/duovie.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">Finance</span>
-                <h3>Duovie</h3>
-                <p>Shared budgets for couples and households.</p>
-                <span class="chip">Coming soon</span>
-              </div>
-            </div>
           </div>
-          <!-- catalog:end -->
         </div>
       </section>
 
-      <section id="principles" aria-labelledby="principles-title">
+      <section style="padding-top: 0" aria-labelledby="next-title">
         <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">Principles</span>
-            <h2 id="principles-title"><span class="grad">Built different.</span><br /><span class="grad">On purpose.</span></h2>
-            <p class="lead">Four promises every YallApps app keeps, from the first release to the last.</p>
+          <div class="section-head">
+            <h2 class="h2" id="next-title">In the works</h2>
+            <p class="lead">What the studio is building next. Each one gets its own page when it is ready to download.</p>
           </div>
-          <div class="cards reveal">
-            <div class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m5.6 5.6 12.8 12.8" /></svg></div>
-              <h3>No ads, ever</h3>
+          <ul class="plain upcoming">
+            <li><img src="/assets/img/apps/chess360.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Chess360</strong><span>Games · Android</span></div></li>
+            <li><img src="/assets/img/apps/wuzzle.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Wuzzle</strong><span>Games</span></div></li>
+            <li><img src="/assets/img/apps/calo360.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Calo360</strong><span>Health</span></div></li>
+            <li><img src="/assets/img/apps/scanfly360.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>ScanFly360</strong><span>Tools</span></div></li>
+            <li><img src="/assets/img/apps/safe180.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Safe180</strong><span>Family &amp; safety</span></div></li>
+            <li><img src="/assets/img/apps/lovivup.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Lovivup</strong><span>Social</span></div></li>
+            <li><img src="/assets/img/apps/twinove.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Twinove</strong><span>Couples</span></div></li>
+            <li><img src="/assets/img/apps/duovie.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Duovie</strong><span>Finance</span></div></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band" aria-labelledby="principles-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="h2" id="principles-title">How we build</h2>
+            <p class="lead">Four commitments that every YallApps app keeps, from the first release to the last.</p>
+          </div>
+          <div class="grid four">
+            <div class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m5.6 5.6 12.8 12.8" /></svg></div>
+              <h3>No advertising</h3>
               <p>No banners, no pop-ups, no paid placements. Nothing competes with what you opened the app for.</p>
             </div>
-            <div class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z" /><path d="m9 12 2 2 4-4" /></svg></div>
-              <h3>No tracking, minimal accounts</h3>
-              <p>No analytics. Most apps need no sign-up; when one does, to connect you with others, it asks only for what it needs.</p>
+            <div class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z" /></svg></div>
+              <h3>No tracking</h3>
+              <p>No analytics SDK and no data sold. Accounts only when an app truly needs one, asking only for what it needs.</p>
             </div>
-            <div class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18" /><path d="M8.5 5.6A7 7 0 0 1 18.4 10H19a4 4 0 0 1 2.2 7.3" /><path d="M17 19H7a5 5 0 0 1-1.6-9.7" /></svg></div>
-              <h3>Offline-first</h3>
-              <p>Apps work without a connection. When they go online, it is optional and explained.</p>
+            <div class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3" /><path d="M11 18h2" /></svg></div>
+              <h3>Your data stays with you</h3>
+              <p>Apps work offline and keep your data on your device. When one goes online, it is optional and explained.</p>
             </div>
-            <div class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg></div>
-              <h3>Verified downloads</h3>
-              <p>Every release is signed with the same key and published with SHA-256 checksums.</p>
+            <div class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg></div>
+              <h3>Verifiable downloads</h3>
+              <p>Every release is built automatically from its source, signed with the same key and published with SHA-256 checksums.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="cta-title" style="padding-top: 0">
-        <div class="wrap">
-          <div class="cta-band reveal">
-            <div style="display: grid; gap: 14px">
-              <span class="eyebrow">Start here</span>
-              <h2 id="cta-title"><span class="grad">Premium apps.</span><br /><span class="grad">Zero </span><span class="red">compromise.</span></h2>
-            </div>
-            <a class="btn btn-primary" href="/athkar360/">
-              Meet Athkar 360
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-            </a>
+      <section aria-labelledby="trust-title">
+        <div class="wrap trust">
+          <div class="section-head" style="margin: 0">
+            <span class="kicker"><i class="dot" aria-hidden="true"></i>Direct downloads</span>
+            <h2 class="h2" id="trust-title">Outside the stores, never outside the rules.</h2>
+            <p class="lead">
+              Our apps are distributed directly, so we can stay independent and ship fixes fast. Every file can be checked before you
+              install it, and the apps update themselves the same way.
+            </p>
+            <a class="link-arrow" href="/security/">How we secure downloads</a>
           </div>
+          <ol class="plain steps">
+            <li><strong>Built from the source</strong><span>Each release is compiled by GitHub Actions from a tagged commit of the source code.</span></li>
+            <li><strong>Signed with one key</strong><span>Android only installs an update signed by the same key as the app you already have.</span></li>
+            <li><strong>Published with checksums</strong><span>SHA-256 fingerprints sit next to every file, and the in-app updaters check them before installing.</span></li>
+          </ol>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span data-year>2026</span> YallApps · Independent app studio</span>
-        <nav aria-label="Footer">
-          <a href="/athkar360/">Athkar 360</a>
-          <a href="/athkar360/privacy/">Athkar 360 privacy</a>
-          <a href="/nexnum/">NexNum</a>
-          <a href="/nexnum/privacy/">NexNum privacy</a>
-          <a href="/yalltv/">YallTV</a>
-          <a href="https://github.com/yallapps">GitHub</a>
-        </nav>
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>Independent app studio. Apps for Android, Windows and Linux, without ads or tracking.</p>
+          </div>
+          <div>
+            <h2>Apps</h2>
+            <ul>
+              <li><a href="/athkar360/">Athkar 360</a></li>
+              <li><a href="/nexnum/">NexNum</a></li>
+              <li><a href="/yalltv/">YallTV</a></li>
+              <li><a href="/powerbat360/">PowerBat360</a></li>
+              <li><a href="/devcorepilot/">DevCorePilot</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Studio</h2>
+            <ul>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/security/">Security</a></li>
+              <li><a href="https://github.com/yallapps">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>No cookies. No analytics.</span>
+        </div>
       </div>
     </footer>
   </body>

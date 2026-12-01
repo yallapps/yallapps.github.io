@@ -1,43 +1,79 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Page not found | YallApps</title>
     <meta name="robots" content="noindex" />
-    
-    <meta name="theme-color" content="#050506" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/athkar360/img/icon-256.webp" type="image/webp" />
     <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css" />
-    <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="/" aria-label="YallApps home">
-          <img src="/assets/img/yallapps-mark.svg" width="32" height="32" alt="" />
-          YallApps
-        </a>
-        <nav class="nav" aria-label="Main">
-          <a class="nav-link" href="/athkar360/">Athkar 360</a>
+        <a class="brand" href="/" aria-label="YallApps home"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="/#apps">Apps</a>
+          <a href="/about/">Studio</a>
+          <a href="/security/">Security</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="page-hero" aria-labelledby="title" style="min-height: 80vh; display: grid; align-items: center">
+      <section class="hero" aria-labelledby="title">
         <div class="wrap">
-          <span class="eyebrow">404</span>
-          <h1 id="title"><span class="grad">Lost in the </span><span class="red">dark.</span></h1>
-          <p class="lead">This page does not exist. The link may be outdated, or the page may have moved.</p>
-          <div><a class="btn btn-primary" href="/">Back to YallApps</a></div>
+          <div class="section-head center">
+            <span class="kicker"><i class="dot" aria-hidden="true"></i>404</span>
+            <h1 class="display" id="title">Lost in the dark.</h1>
+            <p class="lead">This page does not exist. The link may be outdated, or the page may have moved.</p>
+            <div class="actions"><a class="btn btn-primary" href="/">Back to YallApps</a></div>
+          </div>
         </div>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>Independent app studio. Apps for Android, Windows and Linux, without ads or tracking.</p>
+          </div>
+          <div>
+            <h2>Apps</h2>
+            <ul>
+              <li><a href="/athkar360/">Athkar 360</a></li>
+              <li><a href="/nexnum/">NexNum</a></li>
+              <li><a href="/yalltv/">YallTV</a></li>
+              <li><a href="/powerbat360/">PowerBat360</a></li>
+              <li><a href="/devcorepilot/">DevCorePilot</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Studio</h2>
+            <ul>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/security/">Security</a></li>
+              <li><a href="https://github.com/yallapps">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>No cookies. No analytics.</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

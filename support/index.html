@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Support | YallApps</title>
+    <meta name="description" content="How to get help with YallApps apps: what to include in a bug report, where to ask, and answers to common questions." />
+    <link rel="canonical" href="https://yallapps.github.io/support/" />
+    <link rel="alternate" hreflang="en" href="https://yallapps.github.io/support/" />
+    <link rel="alternate" hreflang="fr" href="https://yallapps.github.io/fr/support/" />
+    <link rel="alternate" hreflang="x-default" href="https://yallapps.github.io/support/" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="YallApps" />
+    <meta property="og:title" content="Support | YallApps" />
+    <meta property="og:description" content="How to get help with YallApps apps: what to include in a bug report, where to ask, and answers to common questions." />
+    <meta property="og:url" content="https://yallapps.github.io/support/" />
+    <meta property="og:image" content="https://yallapps.github.io/assets/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="YallApps home"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="/#apps">Apps</a>
+          <a href="/about/">Studio</a>
+          <a href="/security/">Security</a>
+          <a href="/support/">Support</a>
+          <span class="lang">
+            <a href="/support/" lang="en" hreflang="en" aria-current="true">EN</a>
+            <a href="/fr/support/" lang="fr" hreflang="fr">FR</a>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-head" aria-labelledby="title">
+        <div class="wrap">
+          <div class="narrow">
+            <span class="kicker"><i class="dot" aria-hidden="true"></i>Support</span>
+            <h1 class="display" id="title">Support and contact</h1>
+            <p class="lead">Something not working, or a question about an app? Start here.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="prose" aria-label="Support">
+        <div class="wrap">
+          <div class="narrow">
+            <h2>Reporting a problem</h2>
+            <p>The more precise the report, the faster we can reproduce it. Please include:</p>
+            <ul>
+              <li>the app name;</li>
+              <li>its version, shown on the app's settings or about screen;</li>
+              <li>your device and operating system version;</li>
+              <li>the steps that lead to the problem.</li>
+            </ul>
+
+            <h2>Where to write</h2>
+            <ul>
+              <li><strong>DevCorePilot</strong> (open source): the public <a href="https://github.com/yallapps/devcorepilot/issues">issue tracker</a>.</li>
+              <li><strong>Other apps:</strong> by email to <mark class="todo">[TO COMPLETE: support contact email address]</mark>.</li>
+              <li><strong>Security problems:</strong> by email only, never in a public issue. See <a href="/security/">Security</a>.</li>
+            </ul>
+
+            <h2>Common questions</h2>
+            <h3>How do I install an APK?</h3>
+            <p>Download the file from the app's page and open it. Android asks you to allow installs from your browser: allow it for this installation, then confirm. You can turn the permission off again afterwards.</p>
+            <h3>How do updates work?</h3>
+            <p>The Android apps check a public manifest on yallapps.github.io once a day (this can be turned off in the app), only accept files hosted on github.com/yallapps and verify the SHA-256 before installing. You can also download a new version from the app's page and install it over the old one. DevCorePilot updates through its signed updater.</p>
+            <h3>How do I verify a download?</h3>
+            <p>Compare the file's SHA-256 and, on Android, its signing certificate with the values published on the app page. Step by step on the <a href="/security/">security page</a>.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>Independent app studio. Apps for Android, Windows and Linux, without ads or tracking.</p>
+          </div>
+          <div>
+            <h2>Apps</h2>
+            <ul>
+              <li><a href="/athkar360/">Athkar 360</a></li>
+              <li><a href="/nexnum/">NexNum</a></li>
+              <li><a href="/yalltv/">YallTV</a></li>
+              <li><a href="/powerbat360/">PowerBat360</a></li>
+              <li><a href="/devcorepilot/">DevCorePilot</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Studio</h2>
+            <ul>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/security/">Security</a></li>
+              <li><a href="/support/">Support &amp; contact</a></li>
+              <li><a href="https://github.com/yallapps">GitHub</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/legal/">Legal notice</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms of use</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>No cookies. No analytics.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

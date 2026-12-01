@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" class="no-js">
+<html lang="fr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -10,26 +10,29 @@
     <link rel="alternate" hreflang="fr" href="https://yallapps.github.io/fr/athkar360/privacy/" />
     <link rel="alternate" hreflang="ar" href="https://yallapps.github.io/ar/athkar360/privacy/" />
     <link rel="alternate" hreflang="x-default" href="https://yallapps.github.io/athkar360/privacy/" />
-    <meta name="theme-color" content="#040806" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/athkar360/img/icon-256.webp" type="image/webp" />
     <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css" />
-    <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
   </head>
   <body data-app="athkar360">
     <a class="skip" href="#main">Aller au contenu</a>
 
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="/fr/" aria-label="Accueil YallApps">
-          <img src="/assets/img/yallapps-mark.svg" width="32" height="32" alt="" />
-          YallApps
-        </a>
-        <nav class="nav" aria-label="Principal">
-          <a class="nav-link" href="/fr/athkar360/">Athkar 360</a>
-          <span class="lang-switch">
+        <a class="brand" href="/fr/" aria-label="Accueil YallApps"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Principal">
+          <a href="/fr/athkar360/#features">Fonctionnalités</a>
+          <a href="/fr/athkar360/#privacy">Confidentialité</a>
+          <a href="/fr/athkar360/#download">Télécharger</a>
+          <a href="/fr/athkar360/#faq">FAQ</a>
+          <span class="lang">
             <a href="/athkar360/privacy/" lang="en" hreflang="en">EN</a>
             <a href="/fr/athkar360/privacy/" lang="fr" hreflang="fr" aria-current="true">FR</a>
             <a href="/ar/athkar360/privacy/" lang="ar" hreflang="ar">عربي</a>
@@ -39,76 +42,107 @@
     </header>
 
     <main id="main">
-      <section class="page-hero" aria-labelledby="title">
-        <div class="wrap">
-          <span class="eyebrow">Athkar 360</span>
-          <h1 id="title"><span class="grad">Politique de confidentialité</span></h1>
-          <p class="lead">Dernière mise à jour : 26 novembre 2026</p>
+      <section class="page-head" aria-labelledby="title">
+        <div class="narrow">
+          <div class="app-id">
+            <img src="/athkar360/img/icon-256.webp" width="64" height="64" alt="" />
+            <div><b>Athkar 360</b><span>Spiritualité · Android</span></div>
+          </div>
+          <h1 class="h2" id="title">Politique de confidentialité</h1>
+          <p class="updated">Dernière mise à jour : 26 novembre 2026</p>
         </div>
       </section>
 
-      <section>
-        <div class="wrap">
-          <div class="prose">
-            <p>
-              <strong>En bref :</strong> Athkar 360 ne collecte aucune donnée personnelle. Il n’y a ni compte, ni publicité, ni mesure d’audience. Ce que vous faites dans l’app reste sur votre appareil.
-            </p>
+      <section class="prose" aria-labelledby="title">
+        <div class="narrow">
+          <p>
+            <strong>En bref :</strong> Athkar 360 ne collecte aucune donnée personnelle. Il n’y a ni compte, ni publicité, ni mesure d’audience. Ce que vous faites dans l’app reste sur votre appareil.
+          </p>
 
-            <h2>Données stockées sur votre appareil</h2>
-            <p>L’app enregistre les informations suivantes localement, uniquement sur votre appareil :</p>
-            <ul>
-              <li>vos favoris et votre progression quotidienne ;</li>
-              <li>vos séances de tasbih et vos formules personnalisées ;</li>
-              <li>vos préférences (langue, thème, options de lecture, rappels).</li>
-            </ul>
-            <p>Ces informations ne sont jamais envoyées nulle part. Désinstaller l’app les supprime.</p>
+          <h2>Données stockées sur votre appareil</h2>
+          <p>L’app enregistre les informations suivantes localement, uniquement sur votre appareil :</p>
+          <ul>
+            <li>vos favoris et votre progression quotidienne ;</li>
+            <li>vos séances de tasbih et vos formules personnalisées ;</li>
+            <li>vos préférences (langue, thème, options de lecture, rappels).</li>
+          </ul>
+          <p>Ces informations ne sont jamais envoyées nulle part. Désinstaller l’app les supprime.</p>
 
-            <h2>Rappels et notifications</h2>
-            <p>
-              Les rappels sont programmés localement par votre appareil. L’autorisation des notifications n’est demandée que lorsque vous activez un rappel, et aucune notification n’est envoyée depuis un serveur.
-            </p>
+          <h2>Rappels et notifications</h2>
+          <p>
+            Les rappels sont programmés localement par votre appareil. L’autorisation des notifications n’est demandée que lorsque vous activez un rappel, et aucune notification n’est envoyée depuis un serveur.
+          </p>
 
-            <h2>Autorisations</h2>
-            <p>
-              L’app n’accède ni à votre position, ni à vos contacts, ni à votre appareil photo, ni à votre micro. Sur Android, elle peut demander l’autorisation d’installer des mises à jour, utilisée uniquement lorsque vous acceptez une mise à jour (voir ci-dessous).
-            </p>
+          <h2>Autorisations</h2>
+          <p>
+            L’app n’accède ni à votre position, ni à vos contacts, ni à votre appareil photo, ni à votre micro. Sur Android, elle peut demander l’autorisation d’installer des mises à jour, utilisée uniquement lorsque vous acceptez une mise à jour (voir ci-dessous).
+          </p>
 
-            <h2>Recherche de mises à jour (Android)</h2>
-            <p>
-              Une fois par jour, l’app lit un petit fichier public sur <strong>yallapps.github.io</strong> pour savoir si une nouvelle version est disponible. La requête ne contient aucune donnée personnelle ni aucun identifiant. Si vous acceptez une mise à jour, l’app télécharge le fichier d’installation depuis <strong>github.com</strong> et vérifie son intégrité avant d’ouvrir l’installateur Android.
-            </p>
-            <p>
-              Ces fichiers sont hébergés par GitHub. Comme tout serveur web, GitHub peut voir les informations techniques qui accompagnent une requête, comme votre adresse IP, conformément à sa propre déclaration de confidentialité. YallApps ne reçoit ni ne conserve ces informations. Vous pouvez désactiver la recherche automatique dans <strong>Réglages › Mises à jour</strong>.
-            </p>
+          <h2>Recherche de mises à jour (Android)</h2>
+          <p>
+            Une fois par jour, l’app lit un petit fichier public sur <strong>yallapps.github.io</strong> pour savoir si une nouvelle version est disponible. La requête ne contient aucune donnée personnelle ni aucun identifiant. Si vous acceptez une mise à jour, l’app télécharge le fichier d’installation depuis <strong>github.com</strong> et vérifie son intégrité avant d’ouvrir l’installateur Android.
+          </p>
+          <p>
+            Ces fichiers sont hébergés par GitHub. Comme tout serveur web, GitHub peut voir les informations techniques qui accompagnent une requête, comme votre adresse IP, conformément à sa propre déclaration de confidentialité. YallApps ne reçoit ni ne conserve ces informations. Vous pouvez désactiver la recherche automatique dans <strong>Réglages › Mises à jour</strong>.
+          </p>
 
-            <h2>Ce site</h2>
-            <p>
-              Ce site n’utilise ni cookies, ni mesure d’audience, ni polices ou scripts tiers, et n’enregistre rien dans votre navigateur. Il est hébergé sur GitHub Pages.
-            </p>
+          <h2>Ce site</h2>
+          <p>
+            Ce site n’utilise ni cookies, ni mesure d’audience, ni polices ou scripts tiers, et n’enregistre rien dans votre navigateur. Il est hébergé sur GitHub Pages.
+          </p>
 
-            <h2>Enfants</h2>
-            <p>L’app ne collecte aucune donnée personnelle, auprès de personne, y compris les enfants.</p>
+          <h2>Enfants</h2>
+          <p>L’app ne collecte aucune donnée personnelle, auprès de personne, y compris les enfants.</p>
 
-            <h2>Modifications</h2>
-            <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date.</p>
+          <h2>Modifications</h2>
+          <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date.</p>
 
-            <h2>Contact</h2>
-            <p>
-              Pour toute question sur cette politique, ouvrez une issue sur
-              <a href="https://github.com/yallapps/athkar360-releases/issues">github.com/yallapps/athkar360-releases</a>.
-            </p>
-          </div>
+          <h2>Contact</h2>
+          <p>
+            Pour toute question sur cette politique, ouvrez une issue sur
+            <a href="https://github.com/yallapps/athkar360-releases/issues">github.com/yallapps/athkar360-releases</a>.
+          </p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span data-year>2026</span> YallApps</span>
-        <nav aria-label="Pied de page">
-          <a href="/fr/">Toutes les apps</a>
-          <a href="/fr/athkar360/">Athkar 360</a>
-        </nav>
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/fr/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>Studio d’apps indépendant. Des apps pour Android, Windows et Linux, sans publicité ni pistage.</p>
+          </div>
+          <div>
+            <h2>Athkar 360</h2>
+            <ul>
+              <li><a href="/fr/athkar360/#download">Télécharger</a></li>
+              <li><a href="/fr/athkar360/privacy/">Politique de confidentialité</a></li>
+              <li><a href="https://github.com/yallapps/athkar360-releases/releases">Historique des versions</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Studio</h2>
+            <ul>
+              <li><a href="/fr/">Toutes les apps</a></li>
+              <li><a href="/fr/about/">À propos</a></li>
+              <li><a href="/fr/security/">Sécurité</a></li>
+              <li><a href="/fr/support/">Aide et contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Légal</h2>
+            <ul>
+              <li><a href="/fr/legal/">Mentions légales</a></li>
+              <li><a href="/fr/privacy/">Confidentialité</a></li>
+              <li><a href="/fr/terms/">Conditions d’utilisation</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>Aucun cookie. Aucune mesure d’audience.</span>
+        </div>
       </div>
     </footer>
   </body>

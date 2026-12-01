@@ -1,33 +1,32 @@
 <!doctype html>
-<html lang="ar" dir="rtl" class="no-js">
+<html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>YallApps — تطبيقات تستحق انتباهك</title>
-    <meta name="description" content="YallApps استوديو مستقل يصنع تطبيقات جوال راقية، بلا إعلانات ولا تتبّع. حمّلها مباشرةً: كل ملف موقَّع ويمكن التحقق منه." />
+    <title>YallApps — استوديو تطبيقات مستقل</title>
+    <meta name="description" content="YallApps استوديو مستقل يصمّم ويبني تطبيقات لأنظمة Android وWindows وLinux. بلا إعلانات ولا تتبّع، وكل تنزيل موقَّع ويمكن التحقق منه." />
     <link rel="canonical" href="https://yallapps.github.io/ar/" />
     <link rel="alternate" hreflang="en" href="https://yallapps.github.io/" />
     <link rel="alternate" hreflang="fr" href="https://yallapps.github.io/fr/" />
     <link rel="alternate" hreflang="ar" href="https://yallapps.github.io/ar/" />
     <link rel="alternate" hreflang="x-default" href="https://yallapps.github.io/" />
-    <meta name="theme-color" content="#050506" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
     <meta property="og:locale" content="ar_AR" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="YallApps" />
-    <meta property="og:title" content="YallApps — تطبيقات تستحق انتباهك" />
-    <meta property="og:description" content="تطبيقات جوال راقية، بلا إعلانات ولا تتبّع." />
+    <meta property="og:title" content="YallApps — استوديو تطبيقات مستقل" />
+    <meta property="og:description" content="تطبيقات لأنظمة Android وWindows وLinux. بلا إعلانات ولا تتبّع، وتنزيلات يمكن التحقق منها." />
     <meta property="og:url" content="https://yallapps.github.io/ar/" />
     <meta property="og:image" content="https://yallapps.github.io/assets/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="YallApps — تطبيقات تستحق انتباهك" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css" />
-    <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -44,15 +43,16 @@
 
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="/ar/" aria-label="الصفحة الرئيسية لـ YallApps">
-          <img src="/assets/img/yallapps-mark.svg" width="32" height="32" alt="" />
-          YallApps
-        </a>
-        <nav class="nav" aria-label="القائمة الرئيسية">
-          <a class="nav-link" href="#apps">التطبيقات</a>
-          <a class="nav-link" href="#principles">مبادئنا</a>
-          <a class="btn btn-primary" href="#apps">استكشف</a>
-          <span class="lang-switch">
+        <a class="brand" href="/ar/" aria-label="الصفحة الرئيسية لـ YallApps"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="القائمة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+          <a href="/ar/#apps">التطبيقات</a>
+          <a href="/about/">الاستوديو</a>
+          <a href="/security/">الأمان</a>
+          <a href="/support/">الدعم</a>
+          <span class="lang">
             <a href="/" lang="en" hreflang="en">EN</a>
             <a href="/fr/" lang="fr" hreflang="fr">FR</a>
             <a href="/ar/" lang="ar" hreflang="ar" aria-current="true">عربي</a>
@@ -62,255 +62,232 @@
     </header>
 
     <main id="main">
-      <section class="billboard home-hero" aria-labelledby="hero-title">
+      <section class="hero">
         <div class="wrap">
-          <span class="eyebrow">استوديو تطبيقات مستقل</span>
-          <h1 id="hero-title"><span class="grad">تطبيقات تستحق</span><br /><span class="red">انتباهك.</span></h1>
+          <span class="kicker"><i class="dot" aria-hidden="true"></i>استوديو تطبيقات مستقل</span>
+          <h1 class="display">تطبيقات مدروسة، صُمّمت لتكون جديرة بالثقة.</h1>
           <p class="lead">
-            نصمّم تطبيقات جوال راقية تحترمك: لا إعلانات، ولا تتبّع، ولا حساب إلا حين يحتاجه التطبيق فعلًا. حمّلها مباشرةً من المصدر — كل إصدار موقَّع ويمكن التحقق منه.
+            يصمّم YallApps تطبيقات لأنظمة Android وWindows وLinux ويبنيها. لا إعلانات، ولا تتبّع، وكل تنزيل موقَّع ويمكن التحقق منه — مباشرةً من المصدر.
           </p>
-          <div class="ctas">
-            <a class="btn btn-primary" href="#apps">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" /></svg>
-              تصفّح التطبيقات
-            </a>
-            <a class="btn btn-glass" href="#principles">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></svg>
-              مبادئنا
-            </a>
+          <div class="actions">
+            <a class="btn btn-primary" href="#apps">استكشف التطبيقات</a>
+            <a class="btn btn-quiet" href="/about/">عن الاستوديو</a>
           </div>
-          <div class="stats" aria-label="ما لا نفعله أبدًا">
-            <div class="stat"><b>0</b><span>إعلانات</span></div>
-            <div class="stat"><b>0</b><span>متتبِّعات</span></div>
-            <div class="stat"><b>0</b><span>بيانات مُباعة</span></div>
-            <div class="stat"><b class="red">100%</b><span>على جهازك</span></div>
+          <div class="hero-icons" aria-label="تطبيقاتنا">
+            <a href="/ar/athkar360/"><img src="/athkar360/img/icon-256.webp" width="56" height="56" alt="Athkar 360" /></a>
+            <a href="/nexnum/"><img src="/nexnum/img/icon-256.webp" width="56" height="56" alt="NexNum" /></a>
+            <a href="/yalltv/"><img src="/yalltv/img/icon-256.webp" width="56" height="56" alt="YallTV" /></a>
+            <a href="/powerbat360/"><img src="/powerbat360/img/icon-256.webp" width="56" height="56" alt="PowerBat360" /></a>
+            <a href="/devcorepilot/"><img src="/devcorepilot/img/icon-256.webp" width="56" height="56" alt="DevCorePilot" /></a>
           </div>
         </div>
-        <div class="vignette"></div>
       </section>
 
-      <section id="apps" aria-labelledby="featured-title" style="padding-top: 0">
+      <section id="apps" style="padding-top: 0" aria-labelledby="apps-title">
         <div class="wrap">
-          <div class="row-head reveal">
-            <h2 id="featured-title">في الواجهة</h2>
+          <div class="section-head row">
+            <h2 class="h2" id="apps-title">تطبيقاتنا</h2>
+            <p class="muted">Android · Windows · Linux</p>
           </div>
-          <a class="spotlight reveal" href="/ar/athkar360/" data-app="athkar360" data-release="/athkar360" style="margin-top: 16px">
-            <div class="copy">
-              <div class="title-row">
-                <img src="/athkar360/img/icon-256.webp" width="68" height="68" alt="" />
-                <span class="eyebrow">روحانيات · Android</span>
-              </div>
-              <h2><span class="grad">Athkar 360</span></h2>
-              <p class="lead">رفيقك الروحي اليومي: أذكار الصباح والمساء، وعدّاد، وسبحة، وتذكيرات لطيفة — دون اتصال بالإنترنت.</p>
-              <div class="chips">
-                <span class="chip hot" data-when="live" hidden data-version></span>
-                <span class="chip hot" data-when="soon" hidden>قريبًا</span>
-                <span class="chip">مجاني</span>
-                <span class="chip">دون اتصال</span>
-                <span class="chip">بلا حساب</span>
-              </div>
-              <div class="ctas">
-                <span class="btn btn-primary">
-                  اكتشف
-                  <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </span>
-              </div>
-            </div>
-            <div class="fan" aria-hidden="true">
-              <div class="phone"><img src="/athkar360/img/reader-dark.webp" alt="" width="390" height="844" loading="lazy" /></div>
-              <div class="phone"><img src="/athkar360/img/home-dark.webp" alt="" width="390" height="844" loading="lazy" /></div>
-              <div class="phone"><img src="/athkar360/img/tasbih-dark.webp" alt="" width="390" height="844" loading="lazy" /></div>
-            </div>
-          </a>
 
-          <!-- catalog:start (generated by tools/catalog.js) -->
-          <div class="row-head reveal" style="margin-top: clamp(56px, 7vw, 96px)">
-            <h2>كل التطبيقات</h2>
-            <p>4 متاحة · 8 قيد التطوير</p>
-          </div>
-          <div class="cat-filter reveal" role="group" aria-label="التصنيفات">
-            <button type="button" class="cat-btn" data-filter="all" aria-pressed="true">الكل<span class="n">12</span></button>
-            <button type="button" class="cat-btn" data-filter="spirituality" aria-pressed="false">روحانيات<span class="n">1</span></button>
-            <button type="button" class="cat-btn" data-filter="games" aria-pressed="false">ألعاب<span class="n">3</span></button>
-            <button type="button" class="cat-btn" data-filter="health" aria-pressed="false">الصحة<span class="n">1</span></button>
-            <button type="button" class="cat-btn" data-filter="tools" aria-pressed="false">أدوات<span class="n">3</span></button>
-            <button type="button" class="cat-btn" data-filter="family" aria-pressed="false">الأسرة والأمان<span class="n">1</span></button>
-            <button type="button" class="cat-btn" data-filter="love" aria-pressed="false">التعارف والأزواج<span class="n">2</span></button>
-            <button type="button" class="cat-btn" data-filter="finance" aria-pressed="false">المال<span class="n">1</span></button>
-          </div>
-          <div class="catalog reveal">
-            <a class="poster" href="/ar/athkar360/" data-app="athkar360" data-cat="spirituality">
-              <img src="/athkar360/img/home-dark.webp" alt="" width="390" height="844" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">روحانيات</span>
-                <img class="icon" src="/athkar360/img/icon-256.webp" width="44" height="44" alt="" />
+          <div class="tiles">
+            <a class="tile wide" href="/ar/athkar360/" data-app="athkar360">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/athkar360/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/athkar360" hidden></span><span class="badge">Android</span></div>
+                </div>
                 <h3>Athkar 360</h3>
-                <p>أذكار يومية، دون اتصال.</p>
+                <p>رفيق هادئ لأذكار الصباح والمساء، مع قارئ وسبحة وتذكيرات لطيفة. يعمل دون اتصال بالكامل.</p>
+                <span class="link-arrow">اكتشف Athkar 360</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="device">
+                  <picture>
+                    <source srcset="/athkar360/img/home-dark.webp" media="(prefers-color-scheme: dark)" />
+                    <img src="/athkar360/img/home.webp" width="390" height="844" alt="" loading="lazy" />
+                  </picture>
+                </div>
+                <div class="device">
+                  <picture>
+                    <source srcset="/athkar360/img/reader-dark.webp" media="(prefers-color-scheme: dark)" />
+                    <img src="/athkar360/img/reader.webp" width="390" height="844" alt="" loading="lazy" />
+                  </picture>
+                </div>
               </div>
             </a>
-            <a class="poster" href="/nexnum/" data-app="nexnum" data-cat="games">
-              <img src="/nexnum/img/play.webp" alt="" width="390" height="844" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">ألعاب</span>
-                <img class="icon" src="/nexnum/img/icon-256.webp" width="44" height="44" alt="" />
+
+            <a class="tile" href="/nexnum/" data-app="nexnum">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/nexnum/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/nexnum" hidden></span><span class="badge">Android</span></div>
+                </div>
                 <h3>NexNum</h3>
-                <p>مبارزة الأرقام: اكتشف رقم خصمك أولًا.</p>
+                <p>مبارزة الأرقام: اكتشف رقم خصمك قبل أن يكتشف رقمك.</p>
+                <span class="link-arrow">اكتشف NexNum</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="device"><img src="/nexnum/img/play.webp" width="390" height="844" alt="" loading="lazy" /></div>
               </div>
             </a>
-            <a class="poster" href="/powerbat360/" data-app="powerbat360" data-cat="tools">
-              <img src="/powerbat360/img/poster.webp" alt="" width="390" height="844" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">أدوات</span>
-                <img class="icon" src="/powerbat360/img/icon-256.webp" width="44" height="44" alt="" />
+
+            <a class="tile" href="/yalltv/" data-app="yalltv">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/yalltv/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/yalltv" hidden></span><span class="badge">Android TV</span></div>
+                </div>
+                <h3>YallTV</h3>
+                <p>مصادر التلفاز الخاصة بك، تُعرض بأجمل صورة على Android TV والجوال.</p>
+                <span class="link-arrow">اكتشف YallTV</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="window bare"><img src="/yalltv/img/tv-home.webp" width="1280" height="720" alt="" loading="lazy" /></div>
+              </div>
+            </a>
+
+            <a class="tile" href="/powerbat360/" data-app="powerbat360">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/powerbat360/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/powerbat360" hidden></span><span class="badge">Windows</span></div>
+                </div>
                 <h3>PowerBat360</h3>
-                <p>مدرب بطاريتك على Windows.</p>
+                <p>مدرّب بطارية حاسوبك المحمول على Windows: الصحة والسجل وأوضاع الطاقة التلقائية.</p>
+                <span class="link-arrow">اكتشف PowerBat360</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="window"><img src="/powerbat360/img/dashboard.webp" width="1440" height="978" alt="" loading="lazy" /></div>
               </div>
             </a>
-            <a class="poster" href="/devcorepilot/" data-app="devcorepilot" data-cat="tools">
-              <img src="/devcorepilot/img/poster.webp" alt="" width="390" height="844" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">أدوات</span>
-                <img class="icon" src="/devcorepilot/img/icon-256.webp" width="44" height="44" alt="" />
+
+            <a class="tile" href="/devcorepilot/" data-app="devcorepilot">
+              <div class="tile-copy">
+                <div class="tile-title">
+                  <img src="/devcorepilot/img/icon-256.webp" width="52" height="52" alt="" />
+                  <div class="badges"><span class="badge" data-status="/devcorepilot" hidden></span><span class="badge">Windows · Linux</span></div>
+                </div>
                 <h3>DevCorePilot</h3>
-                <p>كل وكلاء البرمجة بالذكاء الاصطناعي في مساحة عمل محلية واحدة.</p>
+                <p>كل وكلاء البرمجة بالذكاء الاصطناعي في مساحة عمل محلية واحدة. مفتوح المصدر.</p>
+                <span class="link-arrow">اكتشف DevCorePilot</span>
+              </div>
+              <div class="tile-media" aria-hidden="true">
+                <div class="window"><img src="/devcorepilot/img/dashboard.webp" width="1440" height="978" alt="" loading="lazy" /></div>
               </div>
             </a>
-            <div class="poster upcoming" data-cat="games" style="--glow: #3b82f6">
-              <img class="app-icon" src="/assets/img/apps/chess360.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">ألعاب</span>
-                <h3>Chess360</h3>
-                <p>شطرنج راقٍ، دون اتصال أمام محرك قوي.</p>
-                <span class="chip">قريبًا</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="games" style="--glow: #8b5cf6">
-              <img class="app-icon" src="/assets/img/apps/wuzzle.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">ألعاب</span>
-                <h3>Wuzzle</h3>
-                <p>اكتشف الكلمة المخفية من خلال تلميح.</p>
-                <span class="chip">قريبًا</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="health" style="--glow: #34d399">
-              <img class="app-icon" src="/assets/img/apps/calo360.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">الصحة</span>
-                <h3>Calo360</h3>
-                <p>السعرات والعناصر الغذائية والعادات، ببساطة.</p>
-                <span class="chip">قريبًا</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="tools" style="--glow: #38bdf8">
-              <img class="app-icon" src="/assets/img/apps/scanfly360.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">أدوات</span>
-                <h3>ScanFly360</h3>
-                <p>امسح مستنداتك ونظّمها وشاركها، دون اتصال.</p>
-                <span class="chip">قريبًا</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="family" style="--glow: #22d3ee">
-              <img class="app-icon" src="/assets/img/apps/safe180.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">الأسرة والأمان</span>
-                <h3>Safe180</h3>
-                <p>ابقَ قريبًا، ابقَ آمنًا.</p>
-                <span class="chip">قريبًا</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="love" style="--glow: #ec4899">
-              <img class="app-icon" src="/assets/img/apps/lovivup.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">التعارف والأزواج</span>
-                <h3>Lovivup</h3>
-                <p>تعارفك القادم يبدأ من هنا.</p>
-                <span class="chip">قريبًا</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="love" style="--glow: #c084fc">
-              <img class="app-icon" src="/assets/img/apps/twinove.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">التعارف والأزواج</span>
-                <h3>Twinove</h3>
-                <p>قلبان. قصة واحدة.</p>
-                <span class="chip">قريبًا</span>
-              </div>
-            </div>
-            <div class="poster upcoming" data-cat="finance" style="--glow: #f97316">
-              <img class="app-icon" src="/assets/img/apps/duovie.webp" width="88" height="88" alt="" loading="lazy" />
-              <div class="info">
-                <span class="cat-label">المال</span>
-                <h3>Duovie</h3>
-                <p>ميزانية مشتركة للزوجين والأسرة.</p>
-                <span class="chip">قريبًا</span>
-              </div>
-            </div>
           </div>
-          <!-- catalog:end -->
         </div>
       </section>
 
-      <section id="principles" aria-labelledby="principles-title">
+      <section style="padding-top: 0" aria-labelledby="next-title">
         <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">مبادئنا</span>
-            <h2 id="principles-title"><span class="grad">مختلفة في صنعها.</span><br /><span class="grad">عن قصد.</span></h2>
+          <div class="section-head">
+            <h2 class="h2" id="next-title">قيد التطوير</h2>
+            <p class="lead">ما يعمل عليه الاستوديو لاحقًا. سيحصل كل تطبيق على صفحته الخاصة حين يصبح جاهزًا للتنزيل.</p>
+          </div>
+          <ul class="plain upcoming">
+            <li><img src="/assets/img/apps/chess360.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Chess360</strong><span>ألعاب · Android</span></div></li>
+            <li><img src="/assets/img/apps/wuzzle.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Wuzzle</strong><span>ألعاب</span></div></li>
+            <li><img src="/assets/img/apps/calo360.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Calo360</strong><span>الصحة</span></div></li>
+            <li><img src="/assets/img/apps/scanfly360.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>ScanFly360</strong><span>أدوات</span></div></li>
+            <li><img src="/assets/img/apps/safe180.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Safe180</strong><span>الأسرة والأمان</span></div></li>
+            <li><img src="/assets/img/apps/lovivup.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Lovivup</strong><span>اجتماعي</span></div></li>
+            <li><img src="/assets/img/apps/twinove.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Twinove</strong><span>الأزواج</span></div></li>
+            <li><img src="/assets/img/apps/duovie.webp" width="40" height="40" alt="" loading="lazy" /><div><strong>Duovie</strong><span>المال</span></div></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band" aria-labelledby="principles-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="h2" id="principles-title">كيف نبني</h2>
             <p class="lead">أربعة وعود يلتزم بها كل تطبيق من YallApps، من الإصدار الأول إلى الأخير.</p>
           </div>
-          <div class="cards reveal">
-            <div class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m5.6 5.6 12.8 12.8" /></svg></div>
-              <h3>لا إعلانات، أبدًا</h3>
+          <div class="grid four">
+            <div class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m5.6 5.6 12.8 12.8" /></svg></div>
+              <h3>لا إعلانات</h3>
               <p>لا لافتات ولا نوافذ منبثقة ولا محتوى مدفوع. لا شيء ينافس ما فتحت التطبيق من أجله.</p>
             </div>
-            <div class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z" /><path d="m9 12 2 2 4-4" /></svg></div>
-              <h3>لا تتبّع، وحسابات بالحد الأدنى</h3>
-              <p>لا تحليلات. معظم التطبيقات لا تتطلب تسجيلًا؛ وحين يحتاجه أحدها، لربطك بالآخرين، لا يطلب إلا الضروري.</p>
+            <div class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z" /></svg></div>
+              <h3>لا تتبّع</h3>
+              <p>لا حزمة تحليلات ولا بيانات تُباع. لا حسابات إلا حين يحتاجها تطبيق فعلًا، ولا يطلب إلا ما يلزمه.</p>
             </div>
-            <div class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18" /><path d="M8.5 5.6A7 7 0 0 1 18.4 10H19a4 4 0 0 1 2.2 7.3" /><path d="M17 19H7a5 5 0 0 1-1.6-9.7" /></svg></div>
-              <h3>دون اتصال أولًا</h3>
-              <p>تعمل التطبيقات دون اتصال. وإن اتصلت بالإنترنت، فذلك اختياري وموضَّح.</p>
+            <div class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3" /><path d="M11 18h2" /></svg></div>
+              <h3>بياناتك تبقى معك</h3>
+              <p>تعمل التطبيقات دون اتصال وتحتفظ ببياناتك على جهازك. وإن اتصل أحدها بالإنترنت فذلك اختياري وموضَّح.</p>
             </div>
-            <div class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg></div>
+            <div class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg></div>
               <h3>تنزيلات يمكن التحقق منها</h3>
-              <p>كل إصدار موقَّع بالمفتاح نفسه ومنشور مع بصمات SHA-256.</p>
+              <p>يُبنى كل إصدار تلقائيًا من مصدره، ويُوقَّع بالمفتاح نفسه، ويُنشر مع بصمات SHA-256.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="cta-title" style="padding-top: 0">
-        <div class="wrap">
-          <div class="cta-band reveal">
-            <div style="display: grid; gap: 14px">
-              <span class="eyebrow">ابدأ من هنا</span>
-              <h2 id="cta-title"><span class="grad">تطبيقات راقية.</span><br /><span class="red">بلا أي تنازل.</span></h2>
-            </div>
-            <a class="btn btn-primary" href="/ar/athkar360/">
-              تعرّف على Athkar 360
-              <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-            </a>
+      <section aria-labelledby="trust-title">
+        <div class="wrap trust">
+          <div class="section-head" style="margin: 0">
+            <span class="kicker"><i class="dot" aria-hidden="true"></i>تنزيلات مباشرة</span>
+            <h2 class="h2" id="trust-title">خارج المتاجر، لكن ليس خارج القواعد.</h2>
+            <p class="lead">
+              نوزّع تطبيقاتنا مباشرةً لنبقى مستقلين وننشر التصحيحات بسرعة. يمكن فحص كل ملف قبل تثبيته، وتُحدّث التطبيقات نفسها بالطريقة ذاتها.
+            </p>
+            <a class="link-arrow" href="/security/">كيف نؤمّن التنزيلات</a>
           </div>
+          <ol class="plain steps">
+            <li><strong>مبني من المصدر</strong><span>يُبنى كل إصدار بواسطة GitHub Actions من إيداع (commit) موسوم من الشيفرة المصدرية.</span></li>
+            <li><strong>موقَّع بمفتاح واحد</strong><span>لا يثبّت Android تحديثًا إلا إذا كان موقَّعًا بالمفتاح نفسه الذي وُقّع به التطبيق المثبَّت لديك.</span></li>
+            <li><strong>منشور مع البصمات</strong><span>توجد بصمات SHA-256 بجانب كل ملف، وتتحقق منها أدوات التحديث داخل التطبيق قبل التثبيت.</span></li>
+          </ol>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span data-year>2026</span> YallApps · استوديو تطبيقات مستقل</span>
-        <nav aria-label="تذييل الصفحة">
-          <a href="/ar/athkar360/">Athkar 360</a>
-          <a href="/ar/athkar360/privacy/">خصوصية Athkar 360</a>
-          <a href="/nexnum/">NexNum</a>
-          <a href="/nexnum/privacy/">خصوصية NexNum (EN)</a>
-          <a href="/yalltv/">YallTV</a>
-          <a href="https://github.com/yallapps">GitHub</a>
-        </nav>
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/ar/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>استوديو تطبيقات مستقل. تطبيقات لأنظمة Android وWindows وLinux، بلا إعلانات ولا تتبّع.</p>
+          </div>
+          <div>
+            <h2>التطبيقات</h2>
+            <ul>
+              <li><a href="/ar/athkar360/">Athkar 360</a></li>
+              <li><a href="/nexnum/">NexNum</a></li>
+              <li><a href="/yalltv/">YallTV</a></li>
+              <li><a href="/powerbat360/">PowerBat360</a></li>
+              <li><a href="/devcorepilot/">DevCorePilot</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>الاستوديو</h2>
+            <ul>
+              <li><a href="/about/">عن الاستوديو</a></li>
+              <li><a href="/security/">الأمان</a></li>
+              <li><a href="/support/">الدعم والتواصل</a></li>
+              <li><a href="https://github.com/yallapps">GitHub</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>قانوني</h2>
+            <ul>
+              <li><a href="/legal/">إشعار قانوني</a></li>
+              <li><a href="/privacy/">الخصوصية</a></li>
+              <li><a href="/terms/">شروط الاستخدام</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>لا ملفات تعريف ارتباط. لا تحليلات.</span>
+        </div>
       </div>
     </footer>
   </body>

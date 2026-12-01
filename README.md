@@ -2,38 +2,37 @@
 
 Source of the YallApps website: https://yallapps.github.io
 
-Static site (HTML, CSS, a little JavaScript), no build step. Fonts are self-hosted; no analytics, no cookies.
+Static site (HTML, CSS, a little JavaScript), no build step. Fonts are self-hosted; no analytics, no cookies, no third-party request.
 
-- `index.html` — home and app catalogue
-- `athkar360/` — Athkar 360 page, privacy policy and screenshots
-- `athkar360/latest.json`, `beta.json`, `android*/` — written by the Athkar 360 release workflow; do not edit by hand
-- `nexnum/` — NexNum page, privacy policy and screenshots (release files written by the NexNum workflow)
-- `powerbat360/` — PowerBat360 page (Windows app), privacy policy and screenshots; `beta.json` lists the current preview build
-- `devcorepilot/` — DevCorePilot page (desktop app, open source: github.com/yallapps/devcorepilot), privacy policy and screenshots
-- `assets/` — shared styles, script, fonts and images
+- `index.html` — home: the apps, what the studio is building next, principles, how downloads are secured
+- `<app>/` — one page per app (`athkar360`, `nexnum`, `yalltv`, `powerbat360`, `devcorepilot`), its privacy policy and screenshots (`img/`)
+- `<app>/latest.json`, `beta.json`, `android*/`, `yalltv/beta/` — **written by the release workflows; never edit by hand**
+- `about/`, `security/`, `support/`, `legal/`, `privacy/`, `terms/` — studio pages
+- `assets/studio.css`, `assets/studio.js` — the design system and the only script; `assets/fonts/`, `assets/img/`
 
 ## Languages
 
-English at the root, French under `fr/`, Arabic (RTL) under `ar/`, for the home page and the Athkar 360 pages.
+English at the root, French under `fr/` (home, Athkar 360 and the studio pages), Arabic (RTL, `dir="rtl"`) under `ar/` (home and Athkar 360).
 Each page lists its translations with `<link rel="alternate" hreflang>` and has a language switch in the header.
-When you change an English page, update its `fr/` and `ar/` copies too. Arabic text uses IBM Plex Sans Arabic
-(`assets/fonts/plex-arabic-*.woff2`, OFL); use logical CSS properties (`margin-inline-start`…) so layouts mirror in RTL.
+When you change an English page, update its `fr/` and `ar/` copies too. Use logical CSS properties
+(`margin-inline-start`…) so layouts mirror in RTL.
 
-## Identity
+## Design
 
-Dark-only, cinematic design. Fonts (Sora, Inter) are self-hosted.
+Sober studio style: neutral light and dark themes that follow the system, real screenshots, one brand red used sparingly.
 
-- **Studio (YallApps)**: deep black + signal red. Used by the home page, header, footer and 404.
-- **Each app**: its own accent colours, set with `data-app="<id>"` on the app page's `<body>` and on its catalogue items.
-  The accents live at the end of `assets/site.css` ("App themes").
+- **Each app** has an accent colour: `data-app="<id>"` on the app page's `<body>` and on its home tile; the colours are under
+  "App accents" at the end of `assets/studio.css`.
+- **Release state** comes from the public manifests: `<body data-release="/<id>">` makes `studio.js` read `latest.json`, then
+  `beta.json`, and show the elements marked `data-when="live"`, `"beta"` or `"soon"`; `data-asset`, `data-sha`, `data-version`
+  are filled in from the manifest. On the home page, `data-status="/<id>"` shows a status badge.
+- `<mark class="todo">` marks information still to be provided: none may remain when publishing.
 
 ## Adding an app
 
-1. Add a theme block `[data-app='<id>']` at the end of `assets/site.css` (background tint, brand colours, accent).
-2. Copy `athkar360/` to `<id>/`: replace texts, screenshots (`img/`, English UI, 390×844 at 2x, WebP — dark screenshots look best),
+1. Add an accent block `[data-app='<id>']` (light and dark) under "App accents" in `assets/studio.css`.
+2. Copy `athkar360/` to `<id>/`: replace texts, screenshots (`img/`, 390×844 at 2x, WebP; light and dark variants when the app has both),
    icon and privacy policy.
-3. Add or update the app in `APPS` in `tools/catalog.js` (category, tagline in EN/FR/AR, `live: true` once published),
-   then run `node tools/catalog.js`: it rebuilds the "All apps" catalogue and category filters on the three home pages.
-   Optionally make the app the "Featured" spotlight.
-   Add the pages to `sitemap.xml`.
+3. On the three home pages, add a tile in "Our apps" (and remove the app from "In the works"). Add the pages to `sitemap.xml`
+   and the app to the footers.
 4. The app's release workflow writes `<id>/latest.json`, `beta.json` and the `android*/` download links.

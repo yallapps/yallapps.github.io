@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>NexNum — The number duel | YallApps</title>
     <meta name="description" content="NexNum: you and the CPU each hide a number from 1 to 100, then take turns guessing with higher/lower hints. First to find the other's number wins. Three CPU levels, a Daily Challenge, missions and badges. Free, offline, no account, no ads." />
     <link rel="canonical" href="https://yallapps.github.io/nexnum/" />
-    <meta name="theme-color" content="#050814" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="YallApps" />
     <meta property="og:title" content="NexNum — The number duel" />
@@ -19,8 +19,8 @@
     <link rel="apple-touch-icon" href="/nexnum/img/apple-touch-icon.png" />
     <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css" />
-    <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/assets/studio.css" />
+    <script src="/assets/studio.js" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -41,97 +41,91 @@
 
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="/" aria-label="YallApps home">
-          <img src="/assets/img/yallapps-mark.svg" width="32" height="32" alt="" />
-          YallApps
-        </a>
-        <nav class="nav" aria-label="Main">
-          <a class="nav-link" href="#features">Features</a>
-          <a class="nav-link" href="#privacy">Privacy</a>
-          <a class="nav-link" href="#faq">FAQ</a>
-          <a class="btn btn-primary" href="#download" data-when="live" hidden>Download</a>
-          <a class="btn btn-primary" href="#download" data-when="soon">Get notified</a>
+        <a class="brand" href="/" aria-label="YallApps home"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="#features">Features</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#download">Download</a>
+          <a href="#faq">FAQ</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="billboard app-hero" aria-labelledby="app-title">
+      <section class="app-hero" aria-labelledby="app-title">
         <div class="wrap">
           <div class="copy">
-            <div class="title-row">
-              <img src="/nexnum/img/icon-256.webp" width="76" height="76" alt="NexNum icon" />
-              <span class="eyebrow">NexNum · Android</span>
+            <div class="app-id">
+              <img src="/nexnum/img/icon-256.webp" width="64" height="64" alt="" />
+              <div><b>NexNum</b><span>Game · Android</span></div>
             </div>
-            <h1 id="app-title"><span class="grad">Hide a number.</span><br /><span class="grad">Find theirs </span><span class="red">first.</span></h1>
+            <h1 class="display" id="app-title">Hide a number. Find theirs first.</h1>
             <p class="lead">
-              You and the CPU each pick a secret number from 1 to 100. Take turns guessing, read the higher/lower hints, and be the first
-              to crack the other's number. Three CPU levels, a Daily Challenge, and no account or ads.
+              You and the CPU each pick a secret number from 1 to 100. Take turns guessing, read the higher/lower hints, and be the first to crack the other's number. Three CPU levels, a Daily Challenge, and no account or ads.
             </p>
-            <div class="ctas">
-              <a class="btn btn-primary" data-when="live" hidden data-asset="arm64-v8a" href="#download">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
+            <div class="actions">
+              <a class="btn btn-app" data-when="live" hidden data-asset="arm64-v8a" aria-disabled="true" href="#download">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
                 Download for Android
               </a>
-              <a class="btn btn-glass" data-when="live" hidden href="#download">All download options</a>
-              <a class="btn btn-primary" data-when="soon" href="#download">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8" /><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0" /></svg>
-                Get notified at launch
+              <a class="btn btn-app" data-when="beta" hidden data-asset="arm64-v8a" aria-disabled="true" href="#download">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
+                Try the public beta
               </a>
-              <a class="btn btn-glass" data-when="soon" href="#features">See what's inside</a>
+              <a class="btn btn-app" data-when="soon" href="#download">Get notified at launch</a>
+              <a class="btn btn-quiet" href="#features">See what's inside</a>
             </div>
-            <div class="release-meta">
-              <span data-when="live" hidden><i class="status-dot live" aria-hidden="true"></i><span data-version></span></span>
-              <span data-when="live" hidden data-published></span>
-              <span data-when="soon"><i class="status-dot" aria-hidden="true"></i>First public release coming soon</span>
-              <span>Free · Android 7.0 and later</span>
+            <div class="facts">
+              <span data-when="live beta" hidden><span class="badge" data-when="live" hidden>Available</span><span class="badge beta" data-when="beta" hidden>Public beta</span> <span data-version></span></span>
+              <span>Free</span>
+              <span>Android 7.0 and later</span>
+              <span>English</span>
             </div>
           </div>
-
-          <div class="fan" aria-hidden="true">
-            <div class="phone"><img src="/nexnum/img/setup.webp" alt="" width="390" height="844" /></div>
-            <div class="phone"><img src="/nexnum/img/play.webp" alt="" width="390" height="844" fetchpriority="high" /></div>
-            <div class="phone"><img src="/nexnum/img/result.webp" alt="" width="390" height="844" /></div>
+          <div class="hero-devices" aria-hidden="true">
+            <div class="device"><img src="/nexnum/img/setup.webp" width="780" height="1688" alt="" /></div>
+            <div class="device"><img src="/nexnum/img/play.webp" width="780" height="1688" alt="" fetchpriority="high" /></div>
           </div>
         </div>
-        <div class="vignette"></div>
       </section>
 
-      <section id="features" aria-labelledby="features-title">
+      <section id="features" class="band" aria-labelledby="features-title">
         <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">Features</span>
-            <h2 id="features-title"><span class="grad">Simple to learn.</span><br /><span class="grad">Hard to put down.</span></h2>
+          <div class="section-head">
+            <h2 class="h2" id="features-title">Simple to learn. Hard to put down.</h2>
             <p class="lead">A duel takes a couple of minutes, with enough strategy to keep you coming back every day.</p>
           </div>
-          <div class="cards three reveal">
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 4l-3 3M7 4l3 3M17 20V4M17 20l-3-3M17 20l3-3" /></svg></div>
+          <div class="grid three">
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 4l-3 3M7 4l3 3M17 20V4M17 20l-3-3M17 20l3-3" /></svg></div>
               <h3>A real duel</h3>
               <p>Both sides hide a number and take turns guessing. Every hint narrows the range on screen, and the first to find the other's number wins.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3" /><path d="M9 9h.01M15 15h.01M15 9h.01M9 15h.01M12 12h.01" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3" /><path d="M9 9h.01M15 15h.01M15 9h.01M9 15h.01M12 12h.01" /></svg></div>
               <h3>Three CPU levels</h3>
               <p>Easy guesses at random, Normal plays smart but slips, Hard never wastes a guess. Harder wins and fewer guesses score more.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M16 3v4M8 3v4M3 10h18" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M16 3v4M8 3v4M3 10h18" /></svg></div>
               <h3>Daily Challenge</h3>
               <p>One secret number for everyone, once a day. Find it in seven guesses or fewer, then share your arrow trail. A new number arrives at midnight.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8" /><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8" /><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" /></svg></div>
               <h3>Missions &amp; levels</h3>
               <p>Three new missions every day, XP for every duel and fifty levels to climb. Play daily to grow a streak protected by shields.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6" /><path d="m8.5 14.5-1.5 7 5-3 5 3-1.5-7" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6" /><path d="m8.5 14.5-1.5 7 5-3 5 3-1.5-7" /></svg></div>
               <h3>Badges &amp; themes</h3>
               <p>Eighteen badges to earn and five themes to unlock, from Cyber Blue to Sunset Arcade.</p>
             </article>
-            <article class="card">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></svg></div>
+            <article class="feature">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></svg></div>
               <h3>Records &amp; stats</h3>
               <p>Best wins, win rate, wins by level, win streaks and a chart of your recent days, all kept on your device.</p>
             </article>
@@ -139,134 +133,85 @@
         </div>
       </section>
 
-      <section aria-labelledby="gallery-title" style="padding-top: 0">
+      <section aria-labelledby="gallery-title">
         <div class="wrap">
-          <div class="row-head reveal">
-            <h2 id="gallery-title">A closer look</h2>
-            <p>Swipe to explore</p>
+          <div class="section-head row">
+            <h2 class="h2" id="gallery-title">A closer look</h2>
+            <p class="muted">Scroll to see more</p>
           </div>
-          <div class="gallery reveal" tabindex="0" aria-label="Screenshots of NexNum">
-            <figure>
-              <div class="phone"><img src="/nexnum/img/setup.webp" alt="New duel: choose the CPU level and type your secret number on a keypad" width="390" height="844" /></div>
-              <figcaption><strong>New duel</strong>Pick a level and your number</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/nexnum/img/play.webp" alt="A duel in progress: the range left for each secret number, the CPU's last guess and both guess histories" width="390" height="844" /></div>
-              <figcaption><strong>Duel</strong>Every hint narrows the range</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/nexnum/img/result.webp" alt="End of a duel: the winner, the score and the guesses on both sides" width="390" height="844" /></div>
-              <figcaption><strong>Result</strong>Score, guesses and rematch</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/nexnum/img/daily.webp" alt="Daily Challenge in progress: today's number is between 51 and 74 after two guesses" width="390" height="844" /></div>
-              <figcaption><strong>Daily Challenge</strong>Same number for everyone</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/nexnum/img/home.webp" alt="Home screen with level, wins, streak and today's challenge" width="390" height="844" /></div>
-              <figcaption><strong>Home</strong>Your day at a glance</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/nexnum/img/missions.webp" alt="Today's three missions with their progress" width="390" height="844" /></div>
-              <figcaption><strong>Missions</strong>Three new goals a day</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/nexnum/img/achievements.webp" alt="Badges, earned and locked" width="390" height="844" /></div>
-              <figcaption><strong>Badges</strong>Eighteen to collect</figcaption>
-            </figure>
-            <figure>
-              <div class="phone"><img src="/nexnum/img/collection.webp" alt="Theme collection with unlock conditions" width="390" height="844" /></div>
-              <figcaption><strong>Themes</strong>Unlock new looks</figcaption>
-            </figure>
+          <div class="screens" tabindex="0" aria-label="Screenshots of NexNum">
+            <figure><img src="/nexnum/img/setup.webp" alt="New duel: choose the CPU level and type your secret number on a keypad" width="780" height="1688" loading="lazy" /><figcaption><strong>New duel</strong>Pick a level and your number</figcaption></figure>
+            <figure><img src="/nexnum/img/play.webp" alt="A duel in progress: the range left for each secret number, the CPU's last guess and both guess histories" width="780" height="1688" loading="lazy" /><figcaption><strong>Duel</strong>Every hint narrows the range</figcaption></figure>
+            <figure><img src="/nexnum/img/result.webp" alt="End of a duel: the winner, the score and the guesses on both sides" width="780" height="1688" loading="lazy" /><figcaption><strong>Result</strong>Score, guesses and rematch</figcaption></figure>
+            <figure><img src="/nexnum/img/daily.webp" alt="Daily Challenge in progress: today's number is between 51 and 74 after two guesses" width="780" height="1688" loading="lazy" /><figcaption><strong>Daily Challenge</strong>Same number for everyone</figcaption></figure>
+            <figure><img src="/nexnum/img/home.webp" alt="Home screen with level, wins, streak and today's challenge" width="780" height="1688" loading="lazy" /><figcaption><strong>Home</strong>Your day at a glance</figcaption></figure>
+            <figure><img src="/nexnum/img/missions.webp" alt="Today's three missions with their progress" width="780" height="1688" loading="lazy" /><figcaption><strong>Missions</strong>Three new goals a day</figcaption></figure>
+            <figure><img src="/nexnum/img/achievements.webp" alt="Badges, earned and locked" width="780" height="1688" loading="lazy" /><figcaption><strong>Badges</strong>Eighteen to collect</figcaption></figure>
+            <figure><img src="/nexnum/img/collection.webp" alt="Theme collection with unlock conditions" width="780" height="1688" loading="lazy" /><figcaption><strong>Themes</strong>Unlock new looks</figcaption></figure>
           </div>
         </div>
       </section>
 
-      <section id="privacy" aria-labelledby="privacy-title">
+      <section id="privacy" class="band" aria-labelledby="privacy-title">
         <div class="wrap split">
-          <div class="section-head reveal" style="margin-bottom: 0">
-            <span class="eyebrow">Privacy</span>
-            <h2 id="privacy-title"><span class="grad">Just you</span><br /><span class="red">and the numbers.</span></h2>
+          <div class="section-head" style="margin: 0">
+            <h2 class="h2" id="privacy-title">Just you and the numbers.</h2>
             <p class="lead">No account, no leaderboard tracking, no ads waiting between games.</p>
-            <p><a href="/nexnum/privacy/">Read the full privacy policy →</a></p>
+            <a class="link-arrow" href="/nexnum/privacy/">Read the privacy policy</a>
           </div>
-          <ul class="checklist reveal">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>No account, no ads, no analytics</strong>Open the game and play. Nothing watches what you do.</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>Your progress stays on your device</strong>Levels, badges, records and statistics are stored locally.</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>No sensitive permissions</strong>No access to your location, contacts, camera or microphone.</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-              <div><strong>One optional request: the update check</strong>Once a day the game reads a public file on this site to see if a new version exists. Nothing about you is sent, and you can turn it off.</div>
-            </li>
+          <ul class="plain checks">
+            <li><div><strong>No account, no ads, no analytics</strong><span>Open the game and play. Nothing watches what you do.</span></div></li>
+            <li><div><strong>Your progress stays on your device</strong><span>Levels, badges, records and statistics are stored locally.</span></div></li>
+            <li><div><strong>No sensitive permissions</strong><span>No access to your location, contacts, camera or microphone.</span></div></li>
+            <li><div><strong>One optional request: the update check</strong><span>Once a day the game reads a public file on this site to see if a new version exists. Nothing about you is sent, and you can turn it off.</span></div></li>
           </ul>
         </div>
       </section>
 
-      <section id="download" aria-labelledby="download-title" style="padding-top: 0">
+      <section id="download" aria-labelledby="download-title">
         <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">Download</span>
-            <h2 id="download-title"><span class="grad">Get NexNum.</span></h2>
-            <p class="lead">Free, with no store account needed. Once installed, the game keeps itself up to date.</p>
+          <div class="section-head">
+            <h2 class="h2" id="download-title">Get NexNum</h2>
+            <p class="lead" data-when="live">Free, with no store account needed. Once installed, the game keeps itself up to date.</p>
+            <p class="lead" data-when="beta" hidden>NexNum is in public beta. Install it now and the game keeps itself up to date.</p>
           </div>
 
-          <div class="notice reveal" data-when="soon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
-            <div>
-              <strong>The first public release is on its way.</strong>
-              <p>Downloads will appear here as soon as version 1.0 is published.</p>
-              <p>
-                Want to know the moment it lands? On GitHub, open the releases repository and choose <strong>Watch › Custom › Releases</strong>:
-                you get one notification per new version, nothing else.
-              </p>
-              <div class="ctas">
-                <a class="btn btn-primary" href="https://github.com/yallapps/nexnum-releases">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8" /><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0" /></svg>
-                  Watch releases on GitHub
-                </a>
-              </div>
-            </div>
+          <div class="notice" data-when="soon" hidden>
+            <h3>The first public release is on its way.</h3>
+            <p>Downloads will appear here as soon as version 1.0 is published.</p>
+            <p>
+              Want to know the moment it lands? On GitHub, open the releases repository and choose <strong>Watch › Custom › Releases</strong>:
+              you get one notification per new version, nothing else.
+            </p>
+            <div class="actions"><a class="btn btn-quiet" href="https://github.com/yallapps/nexnum-releases">Watch releases on GitHub</a></div>
           </div>
 
-          <div class="download-grid" data-when="live" hidden>
+          <div class="download" data-when="live beta" hidden>
             <div class="files">
-              <div class="file recommended">
+              <div class="file">
                 <div>
-                  <h3>Most phones and tablets <span class="chip hot">Recommended</span></h3>
+                  <h3>Most phones and tablets <span class="badge live">Recommended</span></h3>
                   <p>64-bit (arm64-v8a) — nearly every device from the last several years.</p>
                 </div>
-                <a class="btn btn-primary" data-asset="arm64-v8a" aria-disabled="true" href="#">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
-                  Download
-                </a>
+                <a class="btn btn-app" data-asset="arm64-v8a" aria-disabled="true" href="#">Download</a>
               </div>
               <div class="file">
                 <div>
                   <h3>Older devices</h3>
                   <p>32-bit (armeabi-v7a). Try this one if the recommended file does not install.</p>
                 </div>
-                <a class="btn btn-glass" data-asset="armeabi-v7a" aria-disabled="true" href="#">Download</a>
+                <a class="btn btn-quiet" data-asset="armeabi-v7a" aria-disabled="true" href="#">Download</a>
               </div>
               <div class="file">
                 <div>
                   <h3>Not sure?</h3>
                   <p>Universal file: works on every supported device, but is larger.</p>
                 </div>
-                <a class="btn btn-glass" data-asset="universal" aria-disabled="true" href="#">Download</a>
+                <a class="btn btn-quiet" data-asset="universal" aria-disabled="true" href="#">Download</a>
               </div>
-              <p class="muted-link"><span data-version></span> · <a data-release-link href="https://github.com/yallapps/nexnum-releases/releases">Release notes and all files</a></p>
+              <div class="files-foot"><span data-version></span> · <span data-published></span> · <a data-release-link href="https://github.com/yallapps/nexnum-releases/releases">Release notes and all files</a></div>
             </div>
-
-            <div style="display: grid; gap: 16px">
+            <div class="grid">
               <div class="panel">
                 <h3>How to install</h3>
                 <ol>
@@ -277,23 +222,23 @@
               </div>
               <div class="panel">
                 <h3>Verify your download</h3>
-                <p class="small">SHA-256 of the recommended file:</p>
+                <p class="small muted">SHA-256 of the recommended file</p>
                 <div class="code" data-sha="arm64-v8a">—</div>
-                <p class="small">Every release is signed with this certificate (SHA-256):</p>
+                <p class="small muted">Signing certificate (SHA-256), identical for every release</p>
                 <div class="code">BE:E2:4B:EC:C1:15:A1:3A:68:53:D9:57:26:29:94:44:91:9D:2F:D0:67:CB:EC:A0:06:54:DA:19:AF:81:B4:2C</div>
+                <a class="link-arrow small" href="/security/">How to check a file</a>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="faq" aria-labelledby="faq-title" style="padding-top: 0">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <span class="eyebrow">Questions</span>
-            <h2 id="faq-title"><span class="grad">Good to know.</span></h2>
+      <section id="faq" style="padding-top: 0" aria-labelledby="faq-title">
+        <div class="narrow">
+          <div class="section-head">
+            <h2 class="h2" id="faq-title">Questions</h2>
           </div>
-          <div class="faq reveal">
+          <div class="faq">
             <details>
               <summary>Is NexNum really free?</summary>
               <p>Yes. The whole game is free: no subscription, no in-app purchase and no advertising.</p>
@@ -333,12 +278,41 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span data-year>2026</span> YallApps · Independent app studio</span>
-        <nav aria-label="Footer">
-          <a href="/">All apps</a>
-          <a href="/nexnum/privacy/">Privacy policy</a>
-          <a href="https://github.com/yallapps/nexnum-releases/releases">Releases</a>
-        </nav>
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="/"><img src="/assets/img/yallapps-mark.svg" width="28" height="28" alt="" />YallApps</a>
+            <p>Independent app studio. Apps for Android, Windows and Linux, without ads or tracking.</p>
+          </div>
+          <div>
+            <h2>NexNum</h2>
+            <ul>
+              <li><a href="#download">Download</a></li>
+              <li><a href="/nexnum/privacy/">Privacy policy</a></li>
+              <li><a href="https://github.com/yallapps/nexnum-releases/releases">Release history</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Studio</h2>
+            <ul>
+              <li><a href="/">All apps</a></li>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/security/">Security</a></li>
+              <li><a href="/support/">Support &amp; contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/legal/">Legal notice</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms of use</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> YallApps</span>
+          <span>No cookies. No analytics.</span>
+        </div>
       </div>
     </footer>
   </body>

@@ -2,26 +2,26 @@
   "app": "athkar360",
   "name": "Athkar 360",
   "channel": "beta",
-  "version": "1.0.0-rc5",
-  "versionCode": 1000005,
+  "version": "1.0.0-rc6",
+  "versionCode": 1000006,
   "minSupportedVersionCode": 0,
-  "published": "2026-11-26T02:46:12.482Z",
-  "releaseUrl": "https://github.com/yallapps/athkar360-releases/releases/tag/v1.0.0-rc5",
+  "published": "2026-12-01T00:43:35.434Z",
+  "releaseUrl": "https://github.com/yallapps/athkar360-releases/releases/tag/v1.0.0-rc6",
   "assets": {
     "arm64-v8a": {
-      "name": "athkar360-1.0.0-rc5-arm64-v8a.apk",
-      "url": "https://github.com/yallapps/athkar360-releases/releases/download/v1.0.0-rc5/athkar360-1.0.0-rc5-arm64-v8a.apk",
-      "sha256": "0078714bc90058324e46d3cde2a5ba75ef6060ae04865e0542e888475d05cb45"
+      "name": "athkar360-1.0.0-rc6-arm64-v8a.apk",
+      "url": "https://github.com/yallapps/athkar360-releases/releases/download/v1.0.0-rc6/athkar360-1.0.0-rc6-arm64-v8a.apk",
+      "sha256": "b2672b34b2777da27b85c7029c208f2e2b044ab4b88f7318da4f5dbc65d1f254"
     },
     "armeabi-v7a": {
-      "name": "athkar360-1.0.0-rc5-armeabi-v7a.apk",
-      "url": "https://github.com/yallapps/athkar360-releases/releases/download/v1.0.0-rc5/athkar360-1.0.0-rc5-armeabi-v7a.apk",
-      "sha256": "2b424c9c9646bc3d937e4147ec3b553a185149675141c3038dae59e352e1ff87"
+      "name": "athkar360-1.0.0-rc6-armeabi-v7a.apk",
+      "url": "https://github.com/yallapps/athkar360-releases/releases/download/v1.0.0-rc6/athkar360-1.0.0-rc6-armeabi-v7a.apk",
+      "sha256": "ddc3fcac0fa8aeefcf058a0ad38970977376b9f62f47e3253eca47af8d3d5e54"
     },
     "universal": {
-      "name": "athkar360-1.0.0-rc5-universal.apk",
-      "url": "https://github.com/yallapps/athkar360-releases/releases/download/v1.0.0-rc5/athkar360-1.0.0-rc5-universal.apk",
-      "sha256": "e9c4f468e2d364150af7db41a30d8ee837aa215cbd2b984126b439407bdc7318"
+      "name": "athkar360-1.0.0-rc6-universal.apk",
+      "url": "https://github.com/yallapps/athkar360-releases/releases/download/v1.0.0-rc6/athkar360-1.0.0-rc6-universal.apk",
+      "sha256": "1d84bcec603f84853cad635892a3f6bac1ae82310b5a5025dd343df85c041bf6"
     }
   },
   "notes": "First public release.\n\n- Morning and evening adhkar, after prayer, before sleep, upon waking and while travelling.\n- Interactive counter and tasbih.\n- Favorites and offline search.\n- Local reminders.\n- Arabic, French and English interface.\n- Automatic updates on Android: a daily check you can turn off, with checksum verification.\n- Works offline: no account, no analytics. The only network request is the optional update check."

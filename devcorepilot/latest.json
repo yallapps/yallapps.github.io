@@ -11,16 +11,16 @@
       "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.4.0/DevCorePilot_0.4.0_x64-setup.exe",
       "sha256": "b5ef4eead9064bea482e66a43c9c8d5d2d75ac3630acb926c6fa737d03cd85a6"
     },
-    "linux-deb": {
+    "linux-x64-deb": {
       "name": "DevCorePilot_0.4.0_amd64.deb",
       "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.4.0/DevCorePilot_0.4.0_amd64.deb",
       "sha256": "a432575d7d20266e5a0c64086ab6c4a3dfb1c093ce2cac1bdbf851b8b5e51485"
     },
-    "linux-appimage": {
+    "linux-x64-appimage": {
       "name": "DevCorePilot_0.4.0_amd64.AppImage",
       "url": "https://github.com/yallapps/devcorepilot/releases/download/v0.4.0/DevCorePilot_0.4.0_amd64.AppImage",
       "sha256": "d6e6475bd568c4956f409c32f0c54f3430ecd50b35096af7fa69d7fbc561f355"
     }
   },
-  "notes": "Conflicts between sessions: DevCorePilot shows which files several agents changed in their worktrees and the conflicts git predicts before you merge. Also a terminal font setting, a black dark theme, a clearer list of running sessions, and a fix for the new session dialog."
+  "notes": "### Added\n- **Conflicts between sessions.** When agents work in several worktrees of a project, DevCorePilot shows which files\n  more than one of them changed and the conflicts git predicts when their work is merged (`git merge-tree`), on\n  the session list, in the session details, in the Worktrees tab and in the merge dialog before anything is\n  merged. Measured by git; nothing is changed. Uncommitted changes are listed but not predicted.\n- **Terminal font setting** (Settings › Terminal): any common monospace font installed on the computer, with a live\n  sample; Cascadia Mono by default.\n\n### Changed\n- Dark theme: black and neutral surfaces (no blue tint), black terminals.\n- Sidebar: running sessions grouped by project, with their agent, measured status and worktree; the session shown\n  in the workspace is highlighted.\n\n### Fixed\n- New session: choosing a folder that is already a project selects it instead of failing with \"already registered\";\n  the folder warning then follows the folder actually chosen (it could still describe the project selected by\n  default, or a worktree of another project). The warning now names the sessions already running there and ignores\n  archived ones."
 }
